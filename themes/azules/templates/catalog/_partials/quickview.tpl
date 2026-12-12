@@ -43,6 +43,11 @@
         </div>
         <div class="col-md-6 col-sm-6">
           <h1 class="h1">{$product.name}</h1>
+          {if $product.reference_to_display}
+          <p class="product-reference">
+            {l s='Reference' d='Shop.Theme.Catalog'}: <span>{$product.reference_to_display|escape:'html':'UTF-8'}</span>
+          </p>
+         {/if}
           {block name='product_prices'}
             {include file='catalog/_partials/product-prices.tpl'}
           {/block}
@@ -55,9 +60,6 @@
                 <input type="hidden" name="token" value="{$static_token}">
                 <input type="hidden" name="id_product" value="{$product.id}" id="product_page_product_id">
                 <input type="hidden" name="id_customization" value="{$product.id_customization}" id="product_customization_id" class="js-product-customization-id">
-                {block name='product_variants'}
-                  {include file='catalog/_partials/product-variants.tpl'}
-                {/block}
 
                 {block name='product_add_to_cart'}
                   {include file='catalog/_partials/product-add-to-cart.tpl'}
@@ -73,7 +75,6 @@
      </div>
      <div class="modal-footer">
         <div class="product-additional-info js-product-additional-info">
-          {hook h='displayProductAdditionalInfo' product=$product}
         </div>
     </div>
    </div>

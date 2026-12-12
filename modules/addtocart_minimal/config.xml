@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>addtocart_minimal</name>
+    <displayName>Add to Cart Minimal</displayName>
+    <version>1.4.0</version>
+    <author>Marcos</author>
+    <tab>front_office_features</tab>
+    <need_instance>0</need_instance>
+</module>

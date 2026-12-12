@@ -29,7 +29,16 @@
               {/if}
             </li>
         {/foreach}
-      </ul>
+        {if $parent && $parent.page_identifier == 'cms-category-2'}
+          <li class="link" id="lnk-contactenos">
+            <a class="dropdown-item{if $depth === 1} dropdown-submenu{/if}"
+              href="{$urls.pages.contact}" data-depth="{$depth}">
+              Contáctenos
+            </a>
+          </li>
+        {/if}   
+    
+        </ul>
     {/if}
 {/function}
 

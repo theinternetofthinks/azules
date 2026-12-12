@@ -1,0 +1,57 @@
+.home-newsletter-block {
+  padding: 40px;
+  background: #F3F6F9;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+
+.home-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.home-newsletter-form input[type="email"] {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  padding: 7px;
+  font-size: 12px;
+  height: 35px;
+  background: #fff;
+}
+.privacy-check {
+  text-align: left;
+  padding: 12px 0;
+}
+.home-newsletter-form button {
+  padding: 12px 20px;
+  border-radius: 6px;
+}
+.home-newsletter-block .inner-container, .home-newsletter-block .container {
+    max-width: 1440px;
+    margin: auto;
+    padding: 48px 12px;
+    display: flex;
+    gap: 8px;
+}
+@media (min-width: 768px) {
+    .home-newsletter-block .inner-container, .home-newsletter-block .container {
+        padding: 96px 64px;
+        flex-direction: row;
+    }
+}
+
+.home-newsletter-block .col {
+    width: 100%;
+}
+
+.home-newsletter-block .fields {
+  display: flex;
+}
+
+.home-newsletter-block form {
+    display: flex;
+    flex-direction: column;
+}

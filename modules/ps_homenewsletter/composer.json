@@ -1,0 +1,12 @@
+{
+  "name": "marcos/ps_homenewsletter",
+  "description": "Bloque de newsletter funcional para la home",
+  "type": "prestashop-module",
+  "license": "AFL-3.0",
+  "autoload": {
+    "classmap": ["ps_homenewsletter.php"]
+  },
+  "extra": {
+    "legacy": true
+  }
+}

@@ -29,7 +29,10 @@
     <div class="col column">
       <h2 class="caps">AZULES DE VERGARA</h2>
       <p>Especialistas en ropa de trabajo y uniformes laborales desde hace más de 100 años.</p>
-      <h3 class="caps">Suscríbete a la newsletter</h3>
+      <div class="block-seo">
+        <p>Sabemos que cada trabajo requiere un vestuario diferente. Por eso, encontrarás uniformes de trabajo para hostelería, sanidad, industria y construcción, además de calzado laboral, ropa de protección y equipos de protección individual (EPIs). Seleccionamos prendas que combinan funcionalidad, resistencia y comodidad, teniendo en cuenta las exigencias de cada entorno profesional.</p>
+        <p>Tanto si necesitas renovar tu uniforme como si buscas ropa laboral para equipar a tu empresa, queremos ayudarte a elegir la opción más adecuada. Apostamos por ofrecer productos de calidad a precios competitivos, con atención personalizada y asesoramiento especializado. Puedes realizar tu pedido online desde cualquier punto de España o visitarnos en nuestra tienda de ropa de trabajo en Madrid.</p>
+      </div>
       {block name='hook_footer_before'}
         {hook h='displayFooterBefore'}
       {/block}
@@ -54,13 +57,16 @@
           <li>Inscrita, en el Registro Mercantil de Madrid, Tomo 2912, libro 0, folio 85, sección 8, hoja M-49971 B/28279842</li>
         </ul>
       </div>
-      <div class="col">
-        <img src="{$urls.theme_assets}img/financiacion-industria.png" class="img-industria" alt="Financiado por el Ministerio de Industria">
+      <div class="col" style="width: 50%;">
+        <img style="opacity:0;" src="{$urls.theme_assets}img/financiacion-industria.png" class="img-industria" alt="Financiado por el Ministerio de Industria">
       </div>
       <div class="col">
           <h3 class="caps">Formas de pago</h3>
           <ul class="payment-methods">
-            <li></li>
+            <li><i class="icon-paypal"></i></li>
+            <li><i class="icon-visa"></i></li>
+            <li><i class="icon-mastercard"></i></li>
+            <li><i class="icon-transferencia"></i>Transterencia</li>
           <ul>
       </div>
 
@@ -104,8 +110,8 @@
       .footer-top {
         flex-direction: row;
       }
-      .footer-top .col:first-child{
-        max-width: 30%;
+      .footer-top .col.column{
+        max-width: 40%;
       }
     }
 

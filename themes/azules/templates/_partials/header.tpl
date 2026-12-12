@@ -29,23 +29,6 @@
 
 {/block}
 
-{block name='header_nav'}
-  <nav class="header-nav">
-    <div class="container">
-      <div class="row">
-        <div class="hidden-md-up text-sm-center mobile">
-          <div class="float-xs-left" id="menu-icon">
-            <i class="material-icons d-inline">&#xE5D2;</i>
-          </div>
-          <div class="float-xs-right" id="_mobile_cart"></div>
-          <div class="float-xs-right" id="_mobile_user_info"></div>
-          <div class="top-logo" id="_mobile_logo"></div>
-          <div class="clearfix"></div>
-        </div>
-      </div>
-    </div>
-  </nav>
-{/block}
 
 {block name='header_top'}
   <div class="header-top">
@@ -56,21 +39,24 @@
         <span></span>
     </div>
 
-     <div id="_desktop_logo">
-       {if $shop.logo_details}
-         {if $page.page_name == 'index'}
-           <h1>
-             {renderLogo}
-           </h1>
-         {else}
-           {renderLogo}
-         {/if}
-       {/if}
+     <div class="desktop_logo">
+      {renderLogo}
      </div>
 
     <div class="menu-wrapper">
         <div class="user-nav">
-            {hook h='displayNav1'}{hook h='displayNav2'}
+          <div class="search-toggle">
+            <button id="open-search" class="search-btn" aria-label="Buscar">
+              <i class="material-icons">search</i>
+            </button>
+          </div>
+          {hook h='displayNav1'}{hook h='displayNav2'}
+          {block name='header_nav'}
+            <nav class="header-nav">
+                <div class="float-xs-right" id="_mobile_cart"></div>
+                <div class="float-xs-right" id="_mobile_user_info"></div>
+            </nav>
+          {/block}
         </div>
       </div>
 

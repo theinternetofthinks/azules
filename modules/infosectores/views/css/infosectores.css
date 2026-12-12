@@ -10,6 +10,11 @@
     text-transform: uppercase;
     font-weight: 400;
 }
+@media (min-width: 768px) {
+  .infosectores-banner h3 {
+    font-size: 12px;
+  }
+}
 .infosectores-banner img {
     margin-bottom: 16px;
     width: 100%;

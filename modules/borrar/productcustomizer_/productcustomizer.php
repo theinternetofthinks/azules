@@ -1,0 +1,424 @@
+<?php
+if (!defined('_PS_VERSION_')) {
+    exit;
+}
+
+class ProductCustomizer extends Module
+{
+    public function __construct()
+    {
+        $this->name = 'productcustomizer';
+        $this->tab = 'front_office_features';
+        $this->version = '1.0.0';
+        $this->author = 'Marcos';
+        $this->need_instance = 0;
+        $this->bootstrap = true;
+
+        parent::__construct();
+
+        $this->displayName = $this->l('Personalizador de Productos');
+        $this->description = $this->l('Permite añadir opciones de personalización, imágenes y recargos en Elementor.');
+        $this->ps_versions_compliancy = ['min' => '1.7.0.0', 'max' => _PS_VERSION_];
+    }
+
+    public function install()
+    {
+        return parent::install()
+            && $this->registerHook('displayProductButtons')
+            && $this->registerHook('displayHeader')
+            && $this->registerHook('actionCartSave')
+            && $this->registerHook('actionCartPresenterDataModifier')
+            && Configuration::updateValue('PRODUCT_CUSTOMIZER_ACTIVE', 1)
+            && Configuration::updateValue('PRODUCT_CUSTOMIZER_CATEGORIES', '');
+    }
+
+    public function uninstall()
+    {
+        return Configuration::deleteByName('PRODUCT_CUSTOMIZER_ACTIVE')
+            && Configuration::deleteByName('PRODUCT_CUSTOMIZER_CATEGORIES')
+            && parent::uninstall();
+    }
+
+    public function getContent()
+    {
+        $output = '';
+
+        if (Tools::isSubmit('submitProductCustomizer')) {
+            $active = (int)Tools::getValue('PRODUCT_CUSTOMIZER_ACTIVE');
+            $categories = Tools::getValue('PRODUCT_CUSTOMIZER_CATEGORIES');
+
+            if (is_array($categories)) {
+                $categories = implode(',', array_map('intval', $categories));
+            } else {
+                $categories = '';
+            }
+
+            Configuration::updateValue('PRODUCT_CUSTOMIZER_ACTIVE', $active);
+            Configuration::updateValue('PRODUCT_CUSTOMIZER_CATEGORIES', $categories);
+
+            $output .= $this->displayConfirmation($this->l('Configuración guardada correctamente.'));
+        }
+
+        return $output . $this->renderForm();
+    }
+
+    public function renderForm()
+    {
+        $selected_categories = explode(',', Configuration::get('PRODUCT_CUSTOMIZER_CATEGORIES', ''));
+
+        $fields_form = [
+            'form' => [
+                'legend' => [
+                    'title' => $this->l('Ajustes del Personalizador de Productos'),
+                    'icon' => 'icon-cogs'
+                ],
+                'input' => [
+                    [
+                        'type' => 'switch',
+                        'label' => $this->l('Activar Módulo'),
+                        'name' => 'PRODUCT_CUSTOMIZER_ACTIVE',
+                        'is_bool' => true,
+                        'desc' => $this->l('Habilita o deshabilita la personalización en la tienda.'),
+                        'values' => [
+                            ['id' => 'active_on', 'value' => 1, 'label' => $this->l('Sí')],
+                            ['id' => 'active_off', 'value' => 0, 'label' => $this->l('No')]
+                        ]
+                    ],
+                    [
+                        'type' => 'categories',
+                        'label' => $this->l('Categorías permitidas'),
+                        'name' => 'PRODUCT_CUSTOMIZER_CATEGORIES',
+                        'desc' => $this->l('Selecciona las categorías permitidas. Si dejas TODAS desmarcadas, se mostrará en todos los productos.'),
+                        'tree' => [
+                            'id' => 'categories-tree',
+                            'selected_categories' => $selected_categories,
+                            'use_search' => true,
+                            'use_checkbox' => true
+                        ]
+                    ]
+                ],
+                'submit' => [
+                    'title' => $this->l('Guardar Configuración'),
+                    'class' => 'btn btn-default pull-right'
+                ]
+            ]
+        ];
+
+        $helper = new HelperForm();
+        $helper->show_toolbar = false;
+        $helper->table = $this->table;
+        $lang = new Language((int)Configuration::get('PS_LANG_DEFAULT'));
+        $helper->default_form_language = $lang->id;
+        $helper->allow_employee_form_lang = Configuration::get('PS_BO_ALLOW_EMPLOYEE_FORM_LANG') ? Configuration::get('PS_BO_ALLOW_EMPLOYEE_FORM_LANG') : 0;
+        $helper->identifier = $this->identifier;
+        $helper->submit_action = 'submitProductCustomizer';
+        $helper->currentIndex = $this->context->link->getAdminLink('AdminModules', false) . '&configure=' . $this->name . '&tab_module=' . $this->tab . '&module_name=' . $this->name;
+        $helper->token = Tools::getAdminTokenLite('AdminModules');
+
+        $helper->fields_value['PRODUCT_CUSTOMIZER_ACTIVE'] = Configuration::get('PRODUCT_CUSTOMIZER_ACTIVE', 1);
+
+        return $helper->generateForm([$fields_form]);
+    }
+
+    public function hookDisplayHeader()
+    {
+        if (!Configuration::get('PRODUCT_CUSTOMIZER_ACTIVE', 1)) {
+            return;
+        }
+
+        // Carga estricta de CSS para FrontOffice y Elementor
+        $this->context->controller->addCSS($this->_path . 'views/css/productcustomizer.css', 'all');
+
+        if (class_exists('CE\Plugin') || class_exists('Elementor\Plugin')) {
+            $this->registerShortcode();
+        }
+    }
+
+    public function registerShortcode()
+    {
+        if (function_exists('add_shortcode')) {
+            add_shortcode('product_customizer', [$this, 'renderElementorWidget']);
+        }
+    }
+
+    public function renderElementorWidget($atts = [])
+    {
+        return $this->hookDisplayProductButtons([]);
+    }
+
+    public function hookDisplayProductButtons($params)
+    {
+        if (!Configuration::get('PRODUCT_CUSTOMIZER_ACTIVE', 1)) {
+            return '';
+        }
+
+        $id_product = 0;
+        if (isset($params['product']['id_product'])) {
+            $id_product = (int)$params['product']['id_product'];
+        } elseif (isset($params['product']) && is_object($params['product'])) {
+            $id_product = (int)$params['product']->id;
+        } else {
+            $id_product = (int)Tools::getValue('id_product');
+        }
+
+        if ($id_product > 0 && !$this::isProductAllowed($id_product)) {
+            return '';
+        }
+
+        // Asegurar que exista el campo de personalización para este producto
+        if ($id_product > 0) {
+            $this->ensureCustomizationField($id_product);
+        }
+
+        return $this->renderCustomWidget($params);
+    }
+    /**
+     * Crea automáticamente un campo de personalización nativo si no existe para el producto
+     */
+    private function ensureCustomizationField($id_product)
+    {
+        $id_product = (int)$id_product;
+        if (!$id_product) {
+            return;
+        }
+
+        $product = new Product($id_product);
+        $customizationFields = $product->getCustomizationFields($this->context->language->id);
+
+        $hasActiveField = false;
+        if ($customizationFields && is_array($customizationFields)) {
+            foreach ($customizationFields as $field) {
+                if (empty($field['is_deleted'])) {
+                    $hasActiveField = true;
+                    break;
+                }
+            }
+        }
+
+        if (!$hasActiveField) {
+            $languages = Language::getLanguages(false);
+            $labels = [];
+            foreach ($languages as $lang) {
+                $labels[(int)$lang['id_lang']] = 'Personalización Logotipo';
+            }
+
+            $field = new CustomizationField();
+            $field->id_product = $id_product;
+            $field->type = 1; // Product::CUSTOMIZE_TEXTFIELD
+            $field->required = false;
+            $field->is_deleted = false;
+            $field->name = $labels;
+            
+            if ($field->save()) {
+                $product->customizable = 1;
+                $product->text_fields = (int)$product->text_fields + 1;
+                $product->save();
+            }
+        }
+    }
+
+    public static function isProductAllowed($id_product)
+    {
+        $allowed_cats = Configuration::get('PRODUCT_CUSTOMIZER_CATEGORIES', '');
+        if (empty($allowed_cats)) {
+            return true;
+        }
+
+        $allowed_array = array_filter(array_map('intval', explode(',', $allowed_cats)));
+        if (empty($allowed_array)) {
+            return true;
+        }
+
+        $product_cats = Product::getProductCategories($id_product);
+        return (bool)count(array_intersect($allowed_array, $product_cats));
+    }
+
+    private function renderCustomWidget($params)
+    {
+        $custom_options = $this->getCustomOptionsList();
+
+        try {
+            $ajax_url = $this->context->link->getModuleLink($this->name, 'custom', [], true);
+        } catch (Exception $e) {
+            $ajax_url = '';
+        }
+
+        $this->context->smarty->assign([
+            'custom_options' => $custom_options,
+            'customizer_ajax_url' => $ajax_url
+        ]);
+
+        return $this->display(__FILE__, 'views/templates/hook/displayProductButtons.tpl');
+    }
+
+    public function getCustomOptionsList()
+    {
+        return [
+            1 => ['id' => 1, 'name' => 'Pantalla para serigrafía', 'price' => 35.00, 'min' => 10],
+            2 => ['id' => 2, 'name' => 'Picaje para bordados', 'price' => 35.00, 'min' => 10],
+            3 => ['id' => 3, 'name' => 'Vinilo personalizado', 'price' => 4.50, 'min' => 1],
+            4 => ['id' => 4, 'name' => 'Bordado de prenda de pecho', 'price' => 4.50, 'min' => 1],
+            5 => ['id' => 5, 'name' => 'Serigrafía de logotipo', 'price' => 1.50, 'min' => 10],
+        ];
+    }
+
+    public function hookActionCartSave($params)
+    {
+        if (!isset($params['cart']) || !Configuration::get('PRODUCT_CUSTOMIZER_ACTIVE', 1)) {
+            return;
+        }
+
+        $cart = $params['cart'];
+        if (!$cart->id) {
+            return;
+        }
+
+        $products = $cart->getProducts(true); // Forzar refresco de productos de la sesión
+        $options = $this->getCustomOptionsList();
+
+        foreach ($products as $product) {
+            if (!empty($product['id_customization'])) {
+                $customizationData = $cart->getProductCustomization($product['id_product']);
+                if (is_array($customizationData)) {
+                    foreach ($customizationData as $custom) {
+                        if ($custom['id_customization'] == $product['id_customization']) {
+                            foreach ($options as $opt) {
+                                if (strpos($custom['value'], $opt['name']) !== false) {
+                                    $extra_price = (float)$opt['price'];
+
+                                    // 1. Guardar precio en la tabla customization
+                                    Db::getInstance()->execute('
+                                        UPDATE `' . _DB_PREFIX_ . 'customization` 
+                                        SET `price` = ' . $extra_price . ' 
+                                        WHERE `id_customization` = ' . (int)$product['id_customization']
+                                    );
+
+                                    // 2. Incrementar precio unitario directo en la relación cart_product
+                                    Db::getInstance()->execute('
+                                        UPDATE `' . _DB_PREFIX_ . 'cart_product` 
+                                        SET `price` = `price` + ' . $extra_price . ' 
+                                        WHERE `id_cart` = ' . (int)$cart->id . ' 
+                                          AND `id_product` = ' . (int)$product['id_product'] . ' 
+                                          AND `id_product_attribute` = ' . (int)$product['id_product_attribute'] . '
+                                          AND `id_customization` = ' . (int)$product['id_customization']
+                                    );
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    public static function getOrCreateCustomField($id_product, $name, $type = 1)
+    {
+        $db = Db::getInstance();
+        $id_product = (int)$id_product;
+        $type = (int)$type;
+
+        $sqlSearch = '
+            SELECT cf.id_customization_field 
+            FROM `' . _DB_PREFIX_ . 'customization_field` cf
+            INNER JOIN `' . _DB_PREFIX_ . 'customization_field_lang` cfl 
+                ON (cf.id_customization_field = cfl.id_customization_field)
+            WHERE cf.id_product = ' . $id_product . ' 
+              AND cf.type = ' . $type . ' 
+              AND cfl.name = "' . pSQL($name) . '"
+        ';
+
+        $field_id = (int)$db->getValue($sqlSearch);
+
+        if ($field_id > 0) {
+            return $field_id;
+        }
+
+        $db->insert('customization_field', [
+            'id_product' => $id_product,
+            'type' => $type,
+            'required' => 0,
+            'is_module' => 1,
+            'is_deleted' => 0
+        ]);
+
+        $field_id = (int)$db->Insert_ID();
+
+        if ($field_id > 0) {
+            $languages = Language::getLanguages(false);
+            foreach ($languages as $lang) {
+                $db->insert('customization_field_lang', [
+                    'id_customization_field' => $field_id,
+                    'id_lang' => (int)$lang['id_lang'],
+                    'id_shop' => (int)Context::getContext()->shop->id,
+                    'name' => pSQL($name)
+                ]);
+            }
+
+            $db->execute('UPDATE `' . _DB_PREFIX_ . 'product` SET customizable = 1 WHERE id_product = ' . $id_product);
+            $db->execute('UPDATE `' . _DB_PREFIX_ . 'product_shop` SET customizable = 1 WHERE id_product = ' . $id_product . ' AND id_shop = ' . (int)Context::getContext()->shop->id);
+
+            return $field_id;
+        }
+
+        return false;
+    }
+    public function hookActionCartSummaryCallbacks($params)
+    {
+        // Obtener personalizaciones activas en este carrito
+        $cart = $this->context->cart;
+        if (!$cart->id) {
+            return;
+        }
+
+        $sql = 'SELECT SUM(cd.price) as total_extra 
+                FROM `' . _DB_PREFIX_ . 'customization` c
+                INNER JOIN `' . _DB_PREFIX_ . 'customized_data` cd ON (c.id_customization = cd.id_customization)
+                WHERE c.id_cart = ' . (int)$cart->id . ' AND c.in_cart = 1';
+
+        $extraPrice = (float)Db::getInstance()->getValue($sql);
+
+        if ($extraPrice > 0) {
+            // Impacta el extra en el total del carrito
+            return [
+                'custom_extra' => $extraPrice
+            ];
+        }
+    }
+    public function hookActionCartPresenterDataModifier($params)
+        {
+            if (empty($params['presentedCart']['products']) || !$this->context->cart->id) {
+                return;
+            }
+
+            $db = Db::getInstance();
+
+            foreach ($params['presentedCart']['products'] as &$product) {
+                $idProduct = (int)$product['id_product'];
+                $idCart = (int)$this->context->cart->id;
+
+                $customData = $db->executeS('
+                    SELECT cd.value 
+                    FROM `' . _DB_PREFIX_ . 'customization` c
+                    INNER JOIN `' . _DB_PREFIX_ . 'customized_data` cd ON (c.id_customization = cd.id_customization)
+                    WHERE c.id_cart = ' . $idCart . ' 
+                    AND c.id_product = ' . $idProduct . ' 
+                    AND c.in_cart = 1
+                ');
+
+                if (!empty($customData)) {
+                    $fields = [];
+                    foreach ($customData as $row) {
+                        $fields[] = [
+                            'label' => 'Personalización',
+                            'text'  => $row['value'],
+                            'type'  => 'text'
+                        ];
+                    }
+
+                    $product['customizations'][] = [
+                        'fields' => $fields
+                    ];
+                }
+            }
+        }
+    
+}

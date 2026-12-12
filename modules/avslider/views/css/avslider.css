@@ -1,0 +1,10 @@
+/* AV Slider: normaliza el título para que <p>, <h1>, <h2> y <h3> se vean igual */
+.avslider .avslider__title {
+  margin: 0 0 .5rem;
+  line-height: 1.15;
+}
+/* Con una sola diapositiva: sin controles residuales */
+.avslider--single .direction,
+.avslider--single .carousel-indicators {
+  display: none !important;
+}

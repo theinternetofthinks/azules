@@ -75,6 +75,7 @@
       </div>
 
       <div class="product-description">
+      <div class="display-flex">
         {block name='product_name'}
           {if $page.page_name == 'index'}
             <h3 class="h3 product-title"><a href="{$product.url}" content="{$product.url}">{$product.name|truncate:30:'...'}</a></h3>
@@ -82,7 +83,12 @@
             <h2 class="h3 product-title"><a href="{$product.url}" content="{$product.url}">{$product.name|truncate:30:'...'}</a></h2>
           {/if}
         {/block}
-
+        {if $product.reference}
+          <span class="product-miniature-reference">
+            Ref: {$product.reference|escape:'html':'UTF-8'}
+          </span>
+        {/if}
+        </div>
         {block name='product_price_and_shipping'}
           {if $product.show_price}
             <div class="product-price-and-shipping">

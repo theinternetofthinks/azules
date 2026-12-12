@@ -51,11 +51,17 @@
     {if $product.ean13},"gtin13": "{$product.ean13}"
     {elseif $product.upc},"gtin13": "{$product.upc}"
     {/if}
-    {if $product_manufacturer->name OR $shop.name},
-    "brand": {
-      "@type": "Brand",
-      "name": "{if $product_manufacturer->name}{$product_manufacturer->name|escape:'html':'UTF-8'}{else}{$shop.name}{/if}"
-    }
+
+    {assign var="brand_name" value=$shop.name}
+    {if isset($product_manufacturer) && is_object($product_manufacturer) && $product_manufacturer->name}
+      {assign var="brand_name" value=$product_manufacturer->name}
+    {/if}
+
+    {if $brand_name}
+        "brand": {
+          "@type": "Brand",
+          "name": "{$brand_name|escape:'javascript':'UTF-8'}"
+        }
     {/if}
     {if $hasAggregateRating},
     "aggregateRating": {

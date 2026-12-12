@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>azulesdatalayer</name>
+    <displayName><![CDATA[DataLayer GA4 Ecommerce]]></displayName>
+    <version><![CDATA[1.0.1]]></version>
+    <description><![CDATA[Env&iacute;a al dataLayer de Google Tag Manager los eventos de ecommerce est&aacute;ndar de GA4.]]></description>
+    <author><![CDATA[Azules de Vergara]]></author>
+    <tab><![CDATA[analytics_stats]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

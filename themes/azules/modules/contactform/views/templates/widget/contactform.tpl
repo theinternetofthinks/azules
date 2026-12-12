@@ -117,10 +117,30 @@
             </div>
           </div>
         {/if}
-
+      <div class="form-group row">
+        <label class="col-md-3 form-control-label"></label>
+        <div class="col-md-9">
+          <label class="form-check-label" style="display:flex;align-items:center;gap:10px;">
+            <input type="checkbox" name="accept_privacy" required>
+            <span>
+              Acepto la 
+              <a href="/content/6-politica-de-privacidad" target="_blank">
+                política de privacidad
+              </a>
+            </span>
+          </label>
+        </div>
+      </div>
       </section>
 
-      <footer class="form-footer text-sm-right">
+      <footer class="form-footer">
+        <div class="contact-extra-text" style="margin-bottom:20px;">
+
+          <p>AZULES DE VERGARA, S.L. te informa que los datos de carácter personal que nos proporciones rellenando el presente formulario serán tratados por AZULES DE VERGARA, S.L. como responsable de esta web. La finalidad de la recogida y tratamiento de los datos personales que te solicitamos es para enviarte nuestras publicaciones, promociones de productos y/o Servicios y recursos exclusivos. La legitimación se realiza a través del consentimiento del interesado. Te informamos que los datos que nos facilitas los guardará AZULES DE VERGARA, S.L. El hecho de que no introduzcas los datos de carácter personal que aparecen en el formulario como obligatorios podrá tener como consecuencia que no podamos atender tu solicitud. Los datos no se cederán a terceros a no ser que lo exija una ley o sea necesario para cumplir con la finalidad del tratamiento. Podrás ejercer tus derechos de acceso, rectificación, limitación, portabilidad, supresión y cancelación de los datos en azules@azulesdevergara.com así como el derecho a presentar una reclamación ante una autoridad de control. Puedes consultar la información adicional y detallada sobre Protección de Datos en nuestra <a href="/content/6-politica-de-privacidad">Política de privacidad.</a></p>
+
+*Campos obligatorios
+
+        </div>
         <style>
           input[name=url] {
             display: none !important;

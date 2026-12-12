@@ -16,3 +16,7 @@ assets:
       - id: custom-style
         path: assets/css/custom.css
         priority: 200
+
+  javascript:
+    - id: dualprice
+      path: assets/js/dualprice.js

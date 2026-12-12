@@ -1,0 +1,13 @@
+<?php
+if (!defined('_PS_VERSION_')) {
+    exit;
+}
+
+function upgrade_module_1_0_3($module)
+{
+    if (!$module->isRegisteredInHook('actionFrontControllerSetMedia')) {
+        return $module->registerHook('actionFrontControllerSetMedia');
+    }
+
+    return true;
+}
