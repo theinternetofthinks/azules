@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>creditslipattachment</name>
+    <displayName><![CDATA[Adjuntar factura por abono al email]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Adjunta el PDF de la factura por abono al email que recibe el cliente al hacer un reembolso.]]></description>
+    <author><![CDATA[Marcos S&aacute;nchez]]></author>
+    <tab><![CDATA[administration]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>0</need_instance>
+</module>

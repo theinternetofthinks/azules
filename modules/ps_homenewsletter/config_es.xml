@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>ps_homenewsletter</name>
+    <displayName><![CDATA[Bloque Newsletter Home]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Bloque de suscripci&oacute;n funcional en la p&aacute;gina de inicio.]]></description>
+    <author><![CDATA[Marcos]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>1</need_instance>
+</module>

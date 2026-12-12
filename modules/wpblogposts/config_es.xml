@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>wpblogposts</name>
+    <displayName><![CDATA[Posts de WordPress]]></displayName>
+    <version><![CDATA[1.3.0]]></version>
+    <description><![CDATA[Slider con los &uacute;ltimos posts de WordPress en la home y lectura del post dentro de la tienda.]]></description>
+    <author><![CDATA[Marcos]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>
