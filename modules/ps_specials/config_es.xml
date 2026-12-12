@@ -2,7 +2,7 @@
 <module>
     <name>ps_specials</name>
     <displayName><![CDATA[Bloque de promociones especiales]]></displayName>
-    <version><![CDATA[1.0.3]]></version>
+    <version><![CDATA[2.0.0]]></version>
     <description><![CDATA[Muestra informaci&oacute;n sobre las ofertas en un bloque situado en la p&aacute;gina de inicio.]]></description>
     <author><![CDATA[PrestaShop]]></author>
     <tab><![CDATA[front_office_features]]></tab>

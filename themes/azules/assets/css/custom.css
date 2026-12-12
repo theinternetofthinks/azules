@@ -332,6 +332,33 @@ a:hover {
     font-weight: 100;
     text-decoration: none;
     text-transform: none;
+    border: 1px solid rgb(122, 122, 122);
+    border-radius: 6px;
+    width: calc(50% - 12px);
+    margin: 6px;
+    height: 100px;
+    line-height: 17px;
+    display: flex;
+    align-items: center;
+}
+.page-my-account #content .links a span.link-item {
+    width: 100%;
+}
+
+@media (min-width: 991px) {
+  .page-my-account #content .links a {
+    width: calc(33% - 24px);
+    margin: 12px;
+    height: auto;
+  }
+}
+@media (max-width: 991px) {
+  .page-my-account #content .links a span.link-item {
+    background: none;
+    padding: 0;
+    height: fit-content;
+    font-size: 12px;
+  }
 }
 #module-ets_sociallogin-social #content-wrapper,
 #module-ps_emailalerts-account #content-wrapper,
@@ -1773,6 +1800,10 @@ a[title="Mis alertas"] {
   max-width: 100px;
   text-overflow: ellipsis;
   overflow: hidden;
+}
+.wrapper-user-info {
+  flex-direction: column;
+  gap: 8px;
 }
 /* revi 
 .revi-swiper__wrapper {
