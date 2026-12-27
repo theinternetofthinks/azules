@@ -1,0 +1,183 @@
+.revi-sync-svg-loading {
+    display: inline-block;
+    vertical-align: middle;
+    animation: revi-spin 1s linear infinite;
+    width: 32px;
+    height: 32px;
+}
+
+.revi-sync-progress-icon {
+    margin-right: 10px;
+    font-size: 1.5em;
+    vertical-align: middle;
+}
+
+.revi-sync-spin {
+    display: inline-block;
+    animation: revi-spin 1s linear infinite;
+}
+
+@keyframes revi-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.revi-sync-logo-wrapper {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.revi-sync-logo {
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+.revi-sync-btn {
+    display: block;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 1em;
+    background: #f4c318;
+    color: #222;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 18px;
+    transition: background 0.2s;
+}
+
+.revi-sync-btn:hover {
+    background: #ffd700;
+}
+
+.revi-sync-btn-revi {
+    background-color: #EE748F;
+    border: 2px solid #EE748F;
+    color: #F3F0F3 !important;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(238, 116, 143, 0.08);
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.revi-sync-btn-revi:hover {
+    background-color: #d95c77;
+    border-color: #d95c77;
+}
+
+.revi-sync-icon {
+    font-size: 1.3em;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.revi-sync-pending-boxes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.revi-sync-pending-box {
+    background: #fafafa;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 18px 24px;
+    min-width: 120px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(244, 195, 24, 0.07);
+}
+
+.revi-sync-pending-label {
+    font-size: 1em;
+    color: #111;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.revi-sync-pending-num {
+    font-size: 2.2em;
+    font-weight: bold;
+    color: #2d3a4b;
+    margin-bottom: 0;
+}
+
+.revi-sync-container {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 24px 28px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.revi-sync-title {
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 18px;
+    color: #2d3a4b;
+}
+
+
+
+.revi-sync-progress-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.revi-sync-progress-wrapper label {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.revi-sync-progress {
+    flex: 1 1 5rem;
+    min-width: 0;
+    max-width: 420px;
+    height: 32px;
+    accent-color: #EE748F;
+    border-radius: 12px;
+    background: #eee;
+    box-shadow: 0 2px 8px rgba(244, 195, 24, 0.10);
+    font-size: 1.2em;
+}
+
+.revi-sync-pending {
+    margin-bottom: 14px;
+    font-size: 1em;
+    color: #444;
+}
+
+.revi-sync-log {
+    width: 100%;
+    font-family: 'Fira Mono', 'Consolas', monospace;
+    font-size: 0.98em;
+    background: #f8f8f8;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 10px;
+    resize: vertical;
+    min-height: 180px;
+    color: #222;
+    box-sizing: border-box;
+}

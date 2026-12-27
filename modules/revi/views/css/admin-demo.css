@@ -1,0 +1,46 @@
+/* Modo «datos de demo»: franja fija superior en todo el back office (PS 1.6 - 9). */
+.revi-demo-admin-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2147483000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-height: 32px;
+    padding: 5px 12px;
+    background: #EE748F;
+    color: #fff;
+    font: 600 12px/1.3 Montserrat, "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.revi-demo-admin-bar strong {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.revi-demo-admin-bar span {
+    font-weight: 500;
+}
+
+.revi-demo-admin-bar__cta {
+    color: #fff !important;
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+/* Empuja la cabecera de PrestaShop para no taparla. */
+body.revi-demo-admin-bar-active {
+    padding-top: 32px !important;
+}
+
+body.revi-demo-admin-bar-active #header,
+body.revi-demo-admin-bar-active #header_infos,
+body.revi-demo-admin-bar-active .page-head,
+body.revi-demo-admin-bar-active #nav-sidebar {
+    top: 32px;
+}

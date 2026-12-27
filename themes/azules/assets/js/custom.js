@@ -243,17 +243,36 @@ document.addEventListener('DOMContentLoaded', function() {
   } else {
     init();
   }
-  // mover el botón tallas
-  document.addEventListener('DOMContentLoaded', function () {
+  
+// mover el botón tallas junto al título "Talla"
+document.addEventListener('DOMContentLoaded', function () {
   // Guardamos el botón una sola vez, aunque luego lo borren del DOM sigue en memoria
   var btn = document.querySelector('.ce-product-description-short .btn.btn-default');
   if (!btn) return;
 
   function moverBoton() {
     var contenedor = document.querySelector('.custom-sizes-container');
-    if (contenedor && !contenedor.contains(btn)) {
-      contenedor.appendChild(btn);
+    if (!contenedor) return;
+
+    // El título y el contenedor de tallas son hermanos dentro de .attribute-group-item
+    var grupo = contenedor.closest('.attribute-group-item') || contenedor.parentElement;
+
+    var wrapper = grupo.querySelector('.talla-header');
+
+    // Ya está colocado: no hacemos nada (evita bucles con el MutationObserver)
+    if (wrapper && wrapper.contains(btn)) return;
+
+    if (!wrapper) {
+      var titulo = grupo.querySelector('.attribute-group-title');
+      if (!titulo) return;
+
+      wrapper = document.createElement('div');
+      wrapper.className = 'talla-header';
+      titulo.parentNode.insertBefore(wrapper, titulo);
+      wrapper.appendChild(titulo);
     }
+
+    wrapper.appendChild(btn);
   }
 
   moverBoton();
@@ -261,7 +280,7 @@ document.addEventListener('DOMContentLoaded', function() {
   // Al cambiar de color o talla
   if (typeof prestashop !== 'undefined') {
     prestashop.on('updatedProduct', function () {
-      setTimeout(moverBoton, 0); // esperamos a que termine de pintar el bloque nuevo
+      setTimeout(moverBoton, 0);
     });
   }
 

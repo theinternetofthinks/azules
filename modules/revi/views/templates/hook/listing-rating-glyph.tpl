@@ -1,0 +1,1 @@
+<span class="revi-listing-rating__glyph" aria-hidden="true">{if $reviListingRatingDrawSquares}<span class="revi-listing-rating__box"></span><span class="revi-listing-rating__box"></span><span class="revi-listing-rating__box"></span><span class="revi-listing-rating__box"></span><span class="revi-listing-rating__box"></span>{/if}</span>

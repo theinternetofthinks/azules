@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>revi</name>
+    <displayName><![CDATA[Revi.io - Rese&ntilde;as de clientes y productos]]></displayName>
+    <version><![CDATA[8.13.3]]></version>
+    <description><![CDATA[Genera rese&ntilde;as reales de clientes, muestra un widget de confianza, rese&ntilde;as de producto, rich snippets y SEO.]]></description>
+    <author><![CDATA[Revi.io]]></author>
+    <tab><![CDATA[advertising_marketing]]></tab>
+	<confirmUninstall><![CDATA[¿Seguro? Vas a desinstalar Revi]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>

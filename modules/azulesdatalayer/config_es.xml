@@ -2,7 +2,7 @@
 <module>
     <name>azulesdatalayer</name>
     <displayName><![CDATA[DataLayer GA4 Ecommerce]]></displayName>
-    <version><![CDATA[1.0.1]]></version>
+    <version><![CDATA[1.1.0]]></version>
     <description><![CDATA[Env&iacute;a al dataLayer de Google Tag Manager los eventos de ecommerce est&aacute;ndar de GA4.]]></description>
     <author><![CDATA[Azules de Vergara]]></author>
     <tab><![CDATA[analytics_stats]]></tab>

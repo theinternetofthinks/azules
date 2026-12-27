@@ -1,0 +1,9 @@
+# Bloquea el acceso HTTP directo a los logs (incluye rotaciones .1/.2/.3).
+# Los lee solo el modulo por PHP; el acceso remoto pasa por connection?logTail/clearLog con security key.
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+  Order allow,deny
+  Deny from all
+</IfModule>

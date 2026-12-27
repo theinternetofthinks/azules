@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<module>
+	<name>revi</name>
+	<displayName><![CDATA[Revi.io - Customer and Product Reviews]]></displayName>
+	<version><![CDATA[8.13.3]]></version>
+	<description><![CDATA[Generate real customer reviews, displays a trusted widget, product reviews, rich snippets, SEO.]]></description>
+	<author><![CDATA[Revi.io]]></author>
+	<tab><![CDATA[advertising_marketing]]></tab>
+	<confirmUninstall>You are going to uninstall revi, Are you sure?</confirmUninstall>
+	<is_configurable>1</is_configurable>
+	<need_instance>1</need_instance>
+	<limited_countries></limited_countries>
+</module>

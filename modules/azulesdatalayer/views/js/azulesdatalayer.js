@@ -4,6 +4,8 @@
  * - add_to_cart / remove_from_cart: compara el carrito antes y después de cada
  *   evento "updateCart" de PrestaShop (ficha, listado, carrito, modal...).
  * - select_item: clic en un producto de un listado.
+ * - add_shipping_info: al elegir transportista en el checkout.
+ * - add_payment_info: al elegir método de pago en el checkout.
  */
 (function () {
   'use strict';
@@ -11,6 +13,8 @@
   var cfg = window.azulesDLConfig || {};
   var snapshot = null;
   var queue = Promise.resolve();
+  var lastShippingKey = null;
+  var lastPaymentKey = null;
 
   function log() {
     if (cfg.debug && window.console) {
@@ -137,6 +141,70 @@
     });
   }
 
+  /* ------------------------------------------------------------------ */
+  /* Checkout: transportista y método de pago                            */
+  /* ------------------------------------------------------------------ */
+
+  /** Texto de la etiqueta asociada a un input (radio) */
+  function labelText(input) {
+    var txt = '';
+    var labels = document.getElementsByTagName('label');
+    for (var i = 0; i < labels.length; i++) {
+      if (input.id && labels[i].htmlFor === input.id) { txt = labels[i].textContent; break; }
+    }
+    if (!txt && input.closest) {
+      var wrap = input.closest('label');
+      if (wrap) { txt = wrap.textContent; }
+    }
+    return txt.replace(/\s+/g, ' ').trim().slice(0, 100);
+  }
+
+  function carrierName(input) {
+    var row = input.closest ? input.closest('.delivery-option') : null;
+    var el = row ? row.querySelector('.carrier-name') : null;
+    var txt = el ? el.textContent : labelText(input);
+    return txt.replace(/\s+/g, ' ').trim().slice(0, 100);
+  }
+
+  /** Items actuales del carrito, en el mismo formato que ecommerce.items */
+  function checkoutItems() {
+    var items = (window.azulesDL && window.azulesDL.cartItems) || [];
+    return items.map(function (i) { return clean(i); });
+  }
+
+  function onCheckoutChange(e) {
+    var t = e.target;
+    if (!t || t.tagName !== 'INPUT' || !t.checked) { return; }
+    var name = t.getAttribute('name') || '';
+
+    // Transportista: name="delivery_option[ID]"
+    if (name.indexOf('delivery_option') === 0) {
+      if (t.value === lastShippingKey) { return; }
+      lastShippingKey = t.value;
+      var shipItems = checkoutItems();
+      push('add_shipping_info', {
+        currency: cfg.currency,
+        value: itemsValue(shipItems),
+        shipping_tier: carrierName(t),
+        items: shipItems
+      });
+      return;
+    }
+
+    // Método de pago: name="payment-option"
+    if (name === 'payment-option') {
+      if (t.value === lastPaymentKey) { return; }
+      lastPaymentKey = t.value;
+      var payItems = checkoutItems();
+      push('add_payment_info', {
+        currency: cfg.currency,
+        value: itemsValue(payItems),
+        payment_type: labelText(t),
+        items: payItems
+      });
+    }
+  }
+
   function init() {
     // Captura el estado del carrito al cargar la página
     queue = queue.then(getSnapshot);
@@ -146,6 +214,7 @@
     }
 
     document.addEventListener('click', onListClick, true);
+    document.addEventListener('change', onCheckoutChange, true);
   }
 
   if (document.readyState === 'loading') {

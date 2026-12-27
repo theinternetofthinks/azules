@@ -4,7 +4,8 @@
  *
  * Envía al dataLayer de Google Tag Manager los eventos estándar de ecommerce de GA4:
  * view_item_list, select_item, view_item, add_to_cart, remove_from_cart,
- * view_cart, begin_checkout y purchase.
+ * view_cart, begin_checkout, add_shipping_info, add_payment_info, purchase,
+ * search, login y sign_up.
  */
 if (!defined('_PS_VERSION_')) {
     exit;
@@ -17,6 +18,17 @@ class Azulesdatalayer extends Module
 
     private $categoryCache = [];
     private $brandCache = [];
+    private $variantCache = [];
+
+    /** Hooks que usa el módulo (también los registra el upgrade 1.1.0) */
+    private $hooks = [
+        'actionFrontControllerSetMedia',
+        'displayFooter',
+        'displayBeforeBodyClosingTag',
+        'displayOrderConfirmation',
+        'actionAuthentication',
+        'actionCustomerAccountAdd',
+    ];
 
     /** Páginas de listado de productos */
     private $listingPages = [
@@ -33,7 +45,7 @@ class Azulesdatalayer extends Module
     {
         $this->name = 'azulesdatalayer';
         $this->tab = 'analytics_stats';
-        $this->version = '1.0.1';
+        $this->version = '1.1.0';
         $this->author = 'Azules de Vergara';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -52,16 +64,23 @@ class Azulesdatalayer extends Module
     public function install()
     {
         return parent::install()
-            && $this->registerHook([
-                'actionFrontControllerSetMedia',
-                'displayFooter',
-                'displayBeforeBodyClosingTag',
-                'displayOrderConfirmation',
-            ])
+            && $this->registerAzulesHooks()
             && $this->installDb()
             && Configuration::updateValue('AZDL_ID_MODE', 'id')
             && Configuration::updateValue('AZDL_TAX_INCL', 1)
             && Configuration::updateValue('AZDL_DEBUG', 0);
+    }
+
+    /** Público para que lo use upgrade/upgrade-1.1.0.php en instalaciones existentes */
+    public function registerAzulesHooks()
+    {
+        foreach ($this->hooks as $hook) {
+            if (!$this->registerHook($hook)) {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     public function uninstall()
@@ -204,6 +223,51 @@ class Azulesdatalayer extends Module
         return $this->safeRenderPageScript();
     }
 
+    /**
+     * Login: se marca en la cookie y el evento se envía en la página siguiente,
+     * porque tras iniciar sesión PrestaShop redirige.
+     */
+    public function hookActionAuthentication($params)
+    {
+        // En un registro también se dispara el login: si ya hay sign_up pendiente, no se pisa
+        if ($this->getAuthFlag() === '') {
+            $this->setAuthFlag('login');
+        }
+    }
+
+    /** Registro de cuenta nuevo (sign_up) */
+    public function hookActionCustomerAccountAdd($params)
+    {
+        $this->setAuthFlag('sign_up');
+    }
+
+    private function getAuthFlag()
+    {
+        return isset($this->context->cookie->azdl_auth) ? (string) $this->context->cookie->azdl_auth : '';
+    }
+
+    private function setAuthFlag($value)
+    {
+        try {
+            $this->context->cookie->azdl_auth = $value;
+            $this->context->cookie->write();
+        } catch (\Throwable $e) {
+            PrestaShopLogger::addLog('azulesdatalayer auth: ' . $e->getMessage(), 2);
+        }
+    }
+
+    /** Devuelve el evento login/sign_up pendiente (una sola vez) o null */
+    private function consumeAuthEvent()
+    {
+        $event = $this->getAuthFlag();
+        if ($event === '') {
+            return null;
+        }
+        $this->setAuthFlag('');
+
+        return ['event' => $event, 'method' => 'email'];
+    }
+
     /** Si algo falla, el módulo no debe romper nunca la página */
     private function safeRenderPageScript()
     {
@@ -262,12 +326,10 @@ class Azulesdatalayer extends Module
                  WHERE `id_product` = ' . $idProduct
             );
 
+            // El nombre del pedido incluye la combinación ("Nombre - Talla - Color"): se quita para el item_name
             $fullName = (string) $d['product_name'];
             $baseName = (string) Product::getProductName($idProduct, null, $idLang);
-            $variant = '';
-            if ($baseName !== '' && strpos($fullName, $baseName . ' - ') === 0) {
-                $variant = trim(substr($fullName, strlen($baseName) + 3));
-            } else {
+            if ($baseName === '' || strpos($fullName, $baseName . ' - ') !== 0) {
                 $baseName = $fullName;
             }
 
@@ -275,7 +337,7 @@ class Azulesdatalayer extends Module
                 $idProduct,
                 $idAttr,
                 $baseName,
-                $variant,
+                $this->variantFromCombination($idAttr, $idLang),
                 $taxIncl ? $d['unit_price_tax_incl'] : $d['unit_price_tax_excl'],
                 (int) $d['product_quantity'],
                 $row ? (int) $row['id_manufacturer'] : 0,
@@ -330,11 +392,19 @@ class Azulesdatalayer extends Module
 
         $controller = $this->context->controller;
         $page = (isset($controller->php_self) && $controller->php_self) ? $controller->php_self : 'module';
+
+        // login / sign_up pendientes de la acción anterior (inicio de sesión o registro)
+        $events = [];
+        $authEvent = $this->consumeAuthEvent();
+        if ($authEvent) {
+            $events[] = $authEvent;
+        }
+
         if ($page === 'order-confirmation') {
             // El purchase lo gestiona hookDisplayOrderConfirmation
             return $this->scriptTag([
                 'page' => $this->pageInfo($page),
-                'events' => [],
+                'events' => $events,
                 'cartItems' => [],
                 'debug' => (bool) Configuration::get('AZDL_DEBUG'),
             ]);
@@ -342,7 +412,6 @@ class Azulesdatalayer extends Module
 
         $smarty = $this->context->smarty;
         $currency = $this->context->currency->iso_code;
-        $events = [];
         $listItems = [];
         $listName = '';
 
@@ -407,6 +476,17 @@ class Azulesdatalayer extends Module
                 // Solo una vez por carrito, aunque /pedido se recargue en cada paso
                 '_once' => 'begin_checkout_' . (int) $this->context->cart->id,
             ];
+        }
+
+        // Búsqueda: además del view_item_list, el evento search con el término buscado
+        if ($page === 'search') {
+            $term = trim((string) Tools::getValue('s', Tools::getValue('search_query', '')));
+            if ($term !== '') {
+                $events[] = [
+                    'event' => 'search',
+                    'search_term' => $term,
+                ];
+            }
         }
 
         return $this->scriptTag([
@@ -510,6 +590,7 @@ class Azulesdatalayer extends Module
         }
 
         $taxIncl = (bool) Configuration::get('AZDL_TAX_INCL');
+        $idLang = (int) $this->context->language->id;
         $items = [];
 
         foreach ($cart->getProducts() as $p) {
@@ -517,7 +598,7 @@ class Azulesdatalayer extends Module
                 (int) $p['id_product'],
                 (int) $p['id_product_attribute'],
                 (string) $p['name'],
-                isset($p['attributes_small']) ? (string) $p['attributes_small'] : '',
+                $this->variantFromCombination((int) $p['id_product_attribute'], $idLang),
                 $taxIncl ? $p['price_wt'] : $p['price'],
                 (int) $p['cart_quantity'],
                 isset($p['id_manufacturer']) ? (int) $p['id_manufacturer'] : 0,
@@ -548,33 +629,61 @@ class Azulesdatalayer extends Module
     private function itemFromPresented($p, $qty)
     {
         $taxIncl = (bool) Configuration::get('AZDL_TAX_INCL');
-
-        $variant = [];
-        $attributes = $this->val($p, 'attributes', []);
-        if (is_array($attributes)) {
-            foreach ($attributes as $a) {
-                if (isset($a['group'], $a['name'])) {
-                    $variant[] = $a['group'] . ': ' . $a['name'];
-                }
-            }
-        }
+        $idLang = (int) $this->context->language->id;
+        $idAttr = (int) $this->val($p, 'id_product_attribute', 0);
 
         $price = $taxIncl ? $this->val($p, 'price_amount', 0) : $this->val($p, 'price_tax_exc', 0);
 
         $item = $this->buildItem(
             (int) $this->val($p, 'id_product', 0),
-            (int) $this->val($p, 'id_product_attribute', 0),
+            $idAttr,
             (string) $this->val($p, 'name', ''),
-            implode(', ', $variant),
+            $this->variantFromCombination($idAttr, $idLang),
             $price,
             $qty,
             (int) $this->val($p, 'id_manufacturer', 0),
             (int) $this->val($p, 'id_category_default', 0),
             (string) $this->val($p, 'reference', '')
         );
-        $item['_key'] = (int) $this->val($p, 'id_product', 0) . '-' . (int) $this->val($p, 'id_product_attribute', 0) . '-0';
+        $item['_key'] = (int) $this->val($p, 'id_product', 0) . '-' . $idAttr . '-0';
 
         return $item;
+    }
+
+    /**
+     * Formato único de item_variant para ficha, listado, carrito y pedido:
+     * valores de la combinación ordenados por grupo, separados por " / " (ej. "Marino / 48").
+     */
+    private function variantFromCombination($idProductAttribute, $idLang)
+    {
+        $idProductAttribute = (int) $idProductAttribute;
+        if (!$idProductAttribute) {
+            return '';
+        }
+
+        $key = $idProductAttribute . '_' . (int) $idLang;
+        if (!isset($this->variantCache[$key])) {
+            $rows = Db::getInstance()->executeS(
+                'SELECT al.`name` AS `value`
+                 FROM `' . _DB_PREFIX_ . 'product_attribute_combination` pac
+                 INNER JOIN `' . _DB_PREFIX_ . 'attribute` a ON a.`id_attribute` = pac.`id_attribute`
+                 INNER JOIN `' . _DB_PREFIX_ . 'attribute_group` ag ON ag.`id_attribute_group` = a.`id_attribute_group`
+                 INNER JOIN `' . _DB_PREFIX_ . 'attribute_lang` al
+                    ON al.`id_attribute` = a.`id_attribute` AND al.`id_lang` = ' . (int) $idLang . '
+                 WHERE pac.`id_product_attribute` = ' . $idProductAttribute . '
+                 ORDER BY ag.`position` ASC, a.`position` ASC'
+            );
+
+            $values = [];
+            foreach ((array) $rows as $r) {
+                if ($r['value'] !== '' && $r['value'] !== null) {
+                    $values[] = (string) $r['value'];
+                }
+            }
+            $this->variantCache[$key] = implode(' / ', $values);
+        }
+
+        return $this->variantCache[$key];
     }
 
     private function buildItem($idProduct, $idAttr, $name, $variant, $price, $qty, $idManufacturer, $idCategory, $reference, $idLang = null)

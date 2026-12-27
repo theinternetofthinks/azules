@@ -48,3 +48,8 @@
 
 # --- Archivos de subida ---
 /
+# --- Entorno local Docker ---
+/prestashop_local/
+/docker-compose.yml.bak
+*.sql
+*.sql.gz

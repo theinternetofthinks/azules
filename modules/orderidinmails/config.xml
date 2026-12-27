@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>orderidinmails</name>
+    <displayName><![CDATA[ID numérico del pedido en emails]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Sustituye la referencia alfabética del pedido por su ID numérico en los emails.]]></description>
+    <author><![CDATA[Marcos Efrem Sánchez]]></author>
+    <tab><![CDATA[administration]]></tab>
+    <is_configurable>0</is_configurable>
+    <need_instance>0</need_instance>
+</module>

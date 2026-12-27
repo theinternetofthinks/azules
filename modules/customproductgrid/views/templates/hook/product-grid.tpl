@@ -45,7 +45,7 @@
     }
     .grid-video-item video {
         width: 100%;
-        height: auto;
+        height: 100%;
         aspect-ratio: var(--cpg-ratio, 1 / 1);
         display: block;
         object-fit: cover;

@@ -1,0 +1,331 @@
+/*************************************************
+ * MÓDULO productcustomizercart -- PERSONALIZACIÓN DESDE EL CARRITO
+ * Reutiliza a propósito los mismos nombres de clase .pc-modal /
+ * .pc-modal-overlay / .pc-modal-actions que ya usa el módulo
+ * productcustomizer (ficha de producto) para que el aspecto sea
+ * coherente en toda la tienda, aunque sean dos módulos independientes.
+ *************************************************/
+
+.pc-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(13, 27, 42, 0.55);
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.pc-modal {
+    background: #ffffff;
+    border-radius: 8px;
+    max-width: 460px;
+    width: 100%;
+    padding: 28px 26px 24px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+    font-family: inherit;
+    position: relative;
+}
+
+.pc-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    line-height: 1;
+    color: #888;
+    cursor: pointer;
+    padding: 0 4px;
+}
+
+.pc-modal-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.pc-modal-actions button {
+    flex: 1;
+    text-align: center;
+    padding: 12px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid #0d1b2a;
+    line-height: 1.2;
+}
+
+.pc-modal-btn-secondary {
+    background: #ffffff;
+    color: #0d1b2a;
+}
+
+.pc-modal-btn-primary {
+    background: #0d1b2a;
+    color: #ffffff;
+}
+
+.pc-modal-btn-primary:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+/* Enlace "Añadir personalización" bajo el precio de cada línea del
+   carrito (dentro del bloque .test-platilla del tema). */
+.pc-cart-add-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0d1b2a;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.pc-cart-add-link:hover,
+.pc-cart-add-link:focus {
+    color: #2fb5d2;
+    text-decoration: underline;
+}
+
+.pc-cart-add-link .material-icons {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.pc-cart-modal-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+    margin: 0 24px 4px 0;
+}
+
+.pc-cart-modal-subtitle {
+    font-size: 13px;
+    color: #666;
+    margin: 0 0 18px;
+}
+
+.pc-cart-options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.pc-cart-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 10px 14px;
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s;
+}
+
+.pc-cart-option:hover {
+    border-color: #2fb5d2;
+}
+
+.pc-cart-option.active {
+    border-color: #0d1b2a;
+    background: #f5f8fa;
+    box-shadow: 0 0 0 1px #0d1b2a;
+}
+
+.pc-cart-option-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #222;
+}
+
+.pc-cart-option-min {
+    display: block;
+    margin-top: 2px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #8a6d00;
+}
+
+.pc-cart-option-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0d1b2a;
+    white-space: nowrap;
+}
+
+.pc-cart-field {
+    margin-bottom: 14px;
+}
+
+.pc-cart-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.pc-cart-field input[type="file"] {
+    width: 100%;
+    font-size: 13px;
+}
+
+.pc-cart-min-warning {
+    background-color: #fff3cd;
+    color: #7a5b00;
+    border: 1px solid #ffe08a;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.pc-cart-modal-error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    border-radius: 4px;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Enlaces "Editar personalización" / "Quitar personalización" bajo el
+   desglose de una línea ya personalizada. */
+.pc-cart-existing-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.pc-cart-edit-link,
+.pc-cart-remove-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.pc-cart-edit-link {
+    color: #0d1b2a;
+}
+
+.pc-cart-edit-link:hover,
+.pc-cart-edit-link:focus {
+    color: #2fb5d2;
+}
+
+.pc-cart-remove-link {
+    color: #b02a2a;
+}
+
+.pc-cart-remove-link:hover,
+.pc-cart-remove-link:focus {
+    color: #7a1d1d;
+}
+
+.pc-cart-edit-link .material-icons,
+.pc-cart-remove-link .material-icons {
+    font-size: 15px;
+    line-height: 1;
+}
+
+.pc-cart-remove-link.pc-cart-link-disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+
+/* Pregunta "¿primera vez?" dentro del modal (Bordado / Serigrafía). */
+.pc-cart-firsttime {
+    margin: 0 0 14px;
+    padding: 10px 12px;
+    background: #f5f8fa;
+    border: 1px solid #d5dee6;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #222;
+}
+
+.pc-cart-firsttime-q {
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.pc-cart-firsttime label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0 0 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.pc-cart-firsttime input[type="radio"] {
+    margin-top: 2px;
+    flex: 0 0 auto;
+}
+
+/* Desglose de precio bajo una línea personalizada. */
+.pc-cart-breakdown {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #333;
+}
+
+.pc-cart-breakdown table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.pc-cart-breakdown td {
+    padding: 1px 0;
+    vertical-align: top;
+}
+
+.pc-cart-bd-detail {
+    padding: 0 10px;
+    color: #666;
+    white-space: nowrap;
+}
+
+.pc-cart-bd-amount {
+    text-align: right;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.pc-cart-bd-note {
+    margin-top: 2px;
+    font-size: 11px;
+    color: #888;
+}
+
+/* Líneas de "cargo único" (Picaje / Pantalla): las gestiona el módulo, así
+   que se oculta el selector de cantidad y la papelera. */
+.pc-cart-fee-note {
+    margin-top: 4px;
+    font-size: 12px;
+    color: #666;
+}
+
+li.cart-item:has(.pcc-fee-line-marker) .qty,
+li.cart-item:has(.pcc-fee-line-marker) .cart-line-product-actions {
+    visibility: hidden;
+}

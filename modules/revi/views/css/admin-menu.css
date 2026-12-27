@@ -1,0 +1,8 @@
+/* Keep the native PrestaShop menu layout while replacing its generic star. */
+#subtab-AdminRevi > .link > .material-icons {
+    width: 19px;
+    height: 16px;
+    color: transparent;
+    font-size: 0;
+    background: url("../img/revi-favicon.svg") center / 16px 16px no-repeat;
+}
