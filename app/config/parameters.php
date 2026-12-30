@@ -6,7 +6,7 @@
     'database_name' => 'prestashop',
     'database_user' => 'prestashop',
     'database_password' => 'prestashop',
-    'database_prefix' => '3vqe3_',
+    'database_prefix' => 'nbwgd_',
     'database_engine' => 'InnoDB',
     'mailer_transport' => 'smtp',
     'mailer_host' => '127.0.0.1',

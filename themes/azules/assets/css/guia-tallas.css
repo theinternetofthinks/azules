@@ -1,0 +1,65 @@
+/* Guía de tallas visual - Azules de Vergara */
+.gt-modal{--gt-tinta:#0b1b2b;--gt-texto:#4d5967;--gt-azul:#1f5fa8;--gt-suave:#eaf1f9;--gt-borde:#d5dde6;
+  width:min(860px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:6px;
+  background:#fff;color:var(--gt-texto);font:400 15px/1.45 Inter,sans-serif;overflow:auto}
+.gt-modal::backdrop{background:rgba(11,27,43,.6)}
+.gt-modal *{box-sizing:border-box}
+.gt-modal button{font:inherit;cursor:pointer}
+.gt-modal :focus-visible{outline:2px solid var(--gt-azul);outline-offset:2px}
+.gt-caja{padding:20px 24px 24px}
+.gt-cab{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.gt-cab h2{margin:0;font:400 26px/1.2 Thasadith,Inter,sans-serif;color:var(--gt-tinta)}
+.gt-cerrar:hover, .gt-cerrar:focus,
+.gt-cerrar{width:44px;height:44px;margin-right:-12px;border:0;background:none;color:var(--gt-tinta);font-size:28px!important;line-height:1; outline: 0!important;}
+.gt-aviso{margin:0 0 12px;padding:10px 12px;border-radius:4px;background:#fdf1e3;color:#6b3f0a}
+.gt-pestanas{display:flex;gap:20px;margin-bottom:14px;border-bottom:1px solid var(--gt-borde)}
+.gt-pestanas button{min-height:44px;padding:0;border:0;border-bottom:3px solid transparent;background:none;color:var(--gt-texto)}
+.gt-pestanas button[aria-pressed=true]{border-color:var(--gt-tinta);color:var(--gt-tinta);font-weight:600}
+.gt-tallas{display:flex;flex-wrap:wrap;gap:8px}
+.gt-talla{min-width:48px;min-height:44px;padding:0 12px;border:1px solid var(--gt-borde);border-radius:4px;background:#fff;color:var(--gt-tinta)}
+.gt-talla:hover{border-color:var(--gt-tinta)}
+.gt-talla[aria-pressed=true]{border-color:var(--gt-tinta);background:var(--gt-tinta);color:#fff}
+.gt-modal .gt-talla:disabled{border-style:dashed;border-color:var(--gt-borde);color:#6b7887;text-decoration:line-through;cursor:not-allowed}
+.gt-main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;margin:16px 0}
+.gt-sin-figura{grid-template-columns:minmax(0,1fr)}
+.gt-sin-figura .gt-figura{display:none}
+.gt-svg{display:block;width:100%;height:auto}
+.gt-prenda path{fill:var(--gt-suave);stroke:var(--gt-tinta);stroke-width:1.75;stroke-linejoin:round}
+.gt-prenda .gt-costura{fill:none;stroke-width:1;opacity:.45}
+.gt-medida{cursor:pointer}
+.gt-zona{stroke:transparent;stroke-width:22}
+.gt-linea{stroke:#8296ab;stroke-width:1.5;stroke-dasharray:4 4}
+.gt-medida circle{fill:#8296ab}
+.gt-medida rect{fill:#fff;stroke:var(--gt-borde)}
+.gt-medida text{fill:var(--gt-tinta);font:500 13px Inter,sans-serif}
+.gt-medida.is-on .gt-linea{stroke:var(--gt-azul);stroke-width:3;stroke-dasharray:none}
+.gt-medida.is-on circle{fill:var(--gt-azul)}
+.gt-medida.is-on rect{fill:var(--gt-azul);stroke:var(--gt-azul)}
+.gt-medida.is-on text{fill:#fff;font-weight:600}
+.gt-item{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:40px;align-items:center;padding:6px 10px;border:0;border-bottom:1px solid var(--gt-borde);background:none;color:var(--gt-texto);text-align:left}
+.gt-item strong{color:var(--gt-tinta);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gt-item.is-on{background:var(--gt-suave);color:var(--gt-tinta)}
+.gt-comparar{margin-top:18px}
+.gt-comparar label{display:block;margin:0;color:var(--gt-tinta);font-weight:600;text-align:left}
+.gt-comparar p{margin:2px 0 8px;font-size:14px}
+.gt-campo{display:flex;align-items:center;gap:8px}
+.gt-campo input{width:96px;height:44px;padding:0 12px;border:1px solid #8296ab;border-radius:4px;background:#fff;color:var(--gt-tinta);font:inherit;font-size:16px}
+.gt-comparar .gt-res{min-height:21px;margin:8px 0 0;color:var(--gt-tinta);font-weight:500}
+.gt-elegir{width:100%;min-height:48px;margin-top:12px;border:0;border-radius:4px;background:var(--gt-tinta);color:#fff}
+.gt-elegir:hover{background:var(--gt-azul)}
+.gt-elegir[hidden]{display:none}
+.gt-todas summary{padding:10px 0;color:var(--gt-tinta);cursor:pointer}
+.gt-scroll{overflow-x:auto}
+.gt-img{display:block;max-width:100%;height:auto;margin:auto}
+.guia-tallas caption{caption-side:top;padding:8px 0;color:#0b1b2b;font-weight:600;text-align:left}
+/* La tabla, también dentro de la página CMS */
+.guia-tallas{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.guia-tallas th,.guia-tallas td{padding:9px 12px;border:1px solid #d5dde6;text-align:center;white-space:nowrap}
+.guia-tallas tr>:first-child{text-align:left}
+.guia-tallas th{color:#0b1b2b;font-weight:600}
+.guia-tallas .is-on{background:#eaf1f9;color:#0b1b2b;font-weight:600}
+@media (max-width:700px){
+  .gt-caja{padding:14px 16px 20px}
+  .gt-main{grid-template-columns:minmax(0,1fr);gap:12px}
+  .gt-svg{max-width:360px;margin:auto}
+}

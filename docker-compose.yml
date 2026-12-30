@@ -9,7 +9,9 @@ services:
       MYSQL_USER: prestashop
       MYSQL_PASSWORD: prestashop
     volumes:
-      - db_data:/var/lib/mysql
+      - db_prod_data:/var/lib/mysql
+      - ./db-import:/docker-entrypoint-initdb.d:ro
+    command: --max_allowed_packet=512M --innodb_buffer_pool_size=512M
 
   prestashop:
     image: prestashop/prestashop:latest
@@ -33,3 +35,4 @@ services:
 
 volumes:
   db_data:
+  db_prod_data:

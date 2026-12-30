@@ -1,3 +1,10 @@
+# --- Local Docker: imágenes que no existen en local se sirven desde producción ---
+<IfModule mod_rewrite.c>
+RewriteEngine on
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ https://www.azulesdevergara.com/img/$1 [R=302,L]
+</IfModule>
+
 # Apache 2.2
 <IfModule !mod_authz_core.c>
     Order deny,allow

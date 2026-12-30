@@ -53,3 +53,7 @@
 /docker-compose.yml.bak
 *.sql
 *.sql.gz
+/db-import/
+/admin_azules_PS9_*.zip
+/app/config/parameters.php.local-bak
+/_to_delete/

@@ -1,0 +1,1415 @@
+﻿Color;Productos;Familias;Estado
+Negro;814;Negro;
+Blanco;661;Blanco;
+Marino;423;"Azul marino";
+Gris;301;Gris;
+"Azul marino";187;"Azul marino";
+Beige;168;Beige;
+Verde;137;Verde;
+Celeste;136;Celeste;
+Rojo;132;Rojo;
+Azul;102;Azul;
+Naranja;97;Naranja;
+Marrón;90;Marrón;
+Azulina;86;Azul;
+Amarillo;85;Amarillo;
+"Gris marengo";77;Gris;
+Arena;70;Beige;
+Rosa;70;Rosa;
+Turquesa;69;Turquesa;
+Granate;54;Granate;
+"Gris oscuro";50;Gris;
+Fucsia;48;Rosa;
+"Verde botella";46;Verde;
+Morado;41;Morado;
+Pistacho;41;Verde;
+"Marino + Amarillo A.V.";40;"Azul marino, Amarillo, Flúor";
+Negro/Rojo;40;"Negro, Rojo";
+Burdeos;37;Granate;
+"Verde caqui";35;Verde;
+"Azul royal";33;Azul;
+Frambuesa;32;Rosa;
+"Gris perla";31;Gris;
+Camel;30;Marrón;
+Malva;30;Morado;
+"Verde Militar";29;Verde;
+Gris/Naranja;28;"Gris, Naranja";
+Marino/Naranja;28;"Azul marino, Naranja";
+Gris/Negro;27;"Negro, Gris";
+Marino/Amarillo;27;"Azul marino, Amarillo";
+"Verde kaki";27;Verde;
+"Verde musgo";27;Verde;
+"Verde oliva";27;Verde;
+Gris/Amarillo;26;"Gris, Amarillo";
+"Marino + Naranja A.V.";26;"Azul marino, Naranja, Flúor";
+"55 Marino";25;"Azul marino";
+"Amarillo fluor";25;"Amarillo, Flúor";
+"Amarillo AV";23;"Amarillo, Flúor";
+"Azul petroleo";23;Azul;
+"Gris claro";23;Gris;
+Negro/Gris;23;"Negro, Gris";
+"001 Negro";22;Negro;
+"139 Gris Marengo";22;Gris;
+Kaki;22;Beige;revisar
+Negro/Amarillo;22;"Negro, Amarillo";
+Negro/Naranja;22;"Negro, Naranja";
+"02 Negro";21;Negro;
+"0 Negro";20;Negro;
+"102 Blanco";20;Blanco;
+Royal;20;Azul;
+"110 Beige";19;Beige;
+Chocolate;19;Marrón;
+"Verde Caza";19;Verde;
+"312 Negro";18;Negro;
+"AZUL MARINO/NARANJA FLÚOR";18;"Azul marino, Naranja, Flúor";
+"Verde agua";18;Verde;
+"60 Rojo";17;Rojo;
+"AZUL MARINO/AMARILLO FLUOR";17;"Azul marino, Amarillo, Flúor";
+"Gris medio";17;Gris;
+Marino/Rojo;17;"Azul marino, Rojo";
+"Naranja AV";17;"Naranja, Flúor";
+"05 Royal";16;Azul;
+Lila.;16;Morado;
+Marino/Gris;16;"Gris, Azul marino";
+"Naranja Fluor";16;"Naranja, Flúor";
+Gris/Rojo;15;"Gris, Rojo";
+Gris/verde;15;"Gris, Verde";
+Bordeaux;14;Granate;
+Lila;14;Morado;
+"Rojo + Negro";14;"Negro, Rojo";
+"Rojo/Amarillo A.V";14;"Rojo, Amarillo, Flúor";
+Royal.;14;Azul;
+"WH (white)";14;Blanco;
+"157 Nude";13;Beige;
+"Amarillo A.V. + Azul marino";13;"Azul marino, Amarillo, Flúor";
+"Gris + Amarillo A.V.";13;"Gris, Amarillo, Flúor";
+Marino/celeste;13;"Azul marino, Celeste";
+Negro/Verde;13;"Negro, Verde";
+"Verde claro";13;Verde;
+"Verde oscuro";13;Verde;
+"309 Negro profundo";12;Negro;
+Beige/Negro;12;"Negro, Beige";
+C/888;12;;"sin familia"
+Indigo;12;Azul;
+"PLOMO/AMARILLO AV";12;"Gris, Amarillo, Flúor";
+"RB (royal blue)";12;Azul;
+"109 Gris";11;Gris;
+"145 Rojo";11;Rojo;
+"231 Ebano";11;Negro;revisar
+"Amarillo AV / Marino";11;"Azul marino, Amarillo, Flúor";
+Azafata;11;Azul;
+Gris/Celeste;11;"Gris, Celeste";
+"Gris vigoré";11;Gris;
+Negro/Celeste;11;"Negro, Celeste";
+"VERDE/AMARILLO FLUOR";11;"Verde, Amarillo, Flúor";
+"Verde kelly";11;Verde;
+"117 Gris Perla";10;Gris;
+"124 Marrón";10;Marrón;
+"241 Azul royal";10;Azul;
+"319-French marino";10;"Azul marino";
+Berenjena;10;Morado;
+"BK (black)";10;Negro;
+Crudo;10;Beige;
+"Gris oscuro/Negro";10;"Negro, Gris";
+Marino/Royal;10;"Azul marino, Azul";
+Marino/Verde;10;"Azul marino, Verde";
+"NY (navy)";10;"Azul marino";
+"ROJO/AMARILLO FLUOR";10;"Rojo, Amarillo, Flúor";
+Verde/Negro;10;"Negro, Verde";
+"Verde manzana";10;Verde;
+"Verde Petróleo";10;Verde;
+"23 Plomo";9;Gris;
+"115 Turquesa";9;Turquesa;
+"Agua Marina";9;Turquesa;
+"Amarillo A.V./Gris oscuro";9;"Gris, Amarillo, Flúor";
+Azul/Negro;9;"Negro, Azul";
+"Azul celeste";9;Celeste;
+"GRIS/AMARILLO FLUOR";9;"Gris, Amarillo, Flúor";
+Marino/Azulina;9;"Azul marino, Azul";
+"Naranja A.V. + Azul Marino";9;"Azul marino, Naranja, Flúor";
+Skulls;9;Estampado;
+Tejano;9;Azul;
+Vaquero;9;Azul;
+"Verde pistacho";9;Verde;
+"01 Blanco";8;Blanco;
+"15 Verde Militar";8;Verde;
+"61 Azul Navy";8;"Azul marino";
+"101 Blanco";8;Blanco;
+"311 Marino";8;"Azul marino";
+"Amarillo A.V. + Gris";8;"Gris, Amarillo, Flúor";
+"Amarillo A.V/Negro";8;"Negro, Amarillo, Flúor";
+"Azul Caribe";8;Turquesa;
+"Azul denim";8;Azul;
+"BU (burgundy)";8;Granate;
+Cereza;8;Rojo;revisar
+Coral;8;Naranja;revisar
+Crema;8;Beige;
+Gris/Granate;8;"Gris, Granate";
+Hueso;8;Beige;
+"Negro + Amarillo A.V.";8;"Negro, Amarillo, Flúor";
+"Negro + Naranja A.V.";8;"Negro, Naranja, Flúor";
+"RD (red)";8;Rojo;
+"SK (sky blue)";8;Celeste;
+"Verde/Amarillo A.V";8;"Verde, Amarillo, Flúor";
+"46 Plomo Oscuro";7;Gris;
+"104 Marino";7;"Azul marino";
+"127 Pistacho";7;Verde;
+"274 Fucsia";7;Rosa;
+"275 Pistacho";7;Verde;
+Aguamarina;7;Turquesa;
+Antracita;7;Gris;
+Azulina/Amarillo;7;"Azul, Amarillo";
+"Beige Arena";7;Beige;
+Camuflaje;7;Estampado;
+Convoy;7;;"sin familia"
+"Gris plomo";7;Gris;
+"Marino / Amarillo Fluor";7;"Azul marino, Amarillo, Flúor";
+Marino/Azafata;7;"Azul marino, Azul";
+"Naranja AV/ Marino";7;"Azul marino, Naranja, Flúor";
+"NEGRO/AMARILLO FLUOR";7;"Negro, Amarillo, Flúor";
+"NEGRO/NARANJA FLUOR";7;"Negro, Naranja, Flúor";
+"Negro B2010";7;Negro;
+"Negro Vigore";7;Negro;
+Plomo/Negro;7;"Negro, Gris";
+Purpura;7;Morado;
+"Rojo/ 105";7;Rojo;
+"Rojo C/105";7;Rojo;
+"Verde hierba";7;Verde;
+"Verde menta";7;Verde;
+"57 Granate";6;Granate;
+"78 Rosetón";6;Rosa;
+"105 Rojo";6;Rojo;
+"155 Verde agua";6;Verde;
+"175 Verde Pizarra";6;Verde;
+"176 Azul Ceniza";6;Gris;
+"264 Verde botella";6;Verde;
+"268 Caqui";6;Beige;revisar
+"603 Noche";6;"Azul marino";revisar
+Amarillo/Negro;6;"Negro, Amarillo";
+"Azulina/Gris claro/Marino";6;"Gris, Azul marino, Azul";
+"Celeste/ lavanda";6;"Celeste, Morado";
+"GM (grey melange)";6;Gris;
+"GRIS/NARANJA FLUOR";6;"Gris, Naranja, Flúor";
+"Gris / Negro";6;"Negro, Gris";
+"Gris oscuro y claro/Negro";6;"Negro, Gris";
+Incolora;6;;"sin familia"
+Love;6;Estampado;
+"Naranja A.V";6;"Naranja, Flúor";
+"Naranja A.V./Gris oscuro";6;"Gris, Naranja, Flúor";
+Navy;6;"Azul marino";
+Negro/Negro;6;Negro;
+"Rojo A.V.";6;"Rojo, Flúor";
+Verde/Amarillo;6;"Verde, Amarillo";
+"Verde Helecho";6;Verde;
+"Verde oscuro/Gris oscuro/Negro";6;"Negro, Gris, Verde";
+Vino;6;Granate;
+Violeta;6;Morado;
+"12 Rojo";5;Rojo;
+"17 Verde Lab";5;Verde;
+"108 Verde";5;Verde;
+"110 Azul Danubio";5;Azul;
+"146 Burdeos";5;Granate;
+"152 Azul grisáceo";5;Gris;
+"219 Cielo Claro";5;Celeste;
+"350-Gris mezcla";5;Gris;
+"360 - Gris Mezcla";5;Gris;
+"2891 KukuToros";5;Estampado;revisar
+"2898 Kuku Médicos";5;Estampado;
+"2899 Kuku Corazones";5;Estampado;
+Albero;5;Amarillo;
+"Azul marino / Negro";5;"Negro, Azul marino";
+"Azul tejano";5;Azul;
+"AZUL TORMENTA";5;Azul;
+"Beige Claro";5;Beige;
+"Blanco/ Gris";5;"Blanco, Gris";
+"Granate/ 6423";5;Granate;
+"Granate/ Gris";5;"Gris, Granate";
+"Gris antracita / negro";5;"Negro, Gris";
+"Gris Oscuro / Negro";5;"Negro, Gris";
+"Indigo denim";5;Azul;
+"Marino/ 104";5;"Azul marino";
+"Marino / amarillo AV";5;"Azul marino, Amarillo, Flúor";
+"Marino / Gris antracita";5;"Gris, Azul marino";
+"Marino/Marino Oscuro/ Rojo AV WF2758";5;"Azul marino, Rojo, Flúor";
+"Marino/ Negro";5;"Negro, Azul marino";
+"Marino oscuro";5;"Azul marino";
+Negro/blanco;5;"Negro, Blanco";
+"Negro / Gris antracita";5;"Negro, Gris";
+Roseton;5;Rosa;
+"SL (silver)";5;Gris;
+Smile;5;Estampado;
+Solar;5;;"sin familia"
+"Verde B3010";5;Verde;
+"Verde lima";5;Verde;
+"44 Azul Lab";4;Celeste;
+"56 Verde Botella";4;Verde;
+"99 AZUL ELECTRICO";4;Azul;
+"107 Celeste";4;Celeste;
+"119 Malva";4;Morado;
+"133 Coral";4;Naranja;revisar
+"159 Verde Pino";4;Verde;
+"273 Celeste";4;Celeste;
+"318 Azul marino";4;"Azul marino";
+"601-Azul claro";4;Celeste;
+"605 Óptico Blanco";4;Blanco;
+"2875 Guante";4;Estampado;revisar
+"2876 Fonendo";4;Estampado;revisar
+"2878 Woof";4;Estampado;revisar
+"2881 Molares";4;Estampado;revisar
+"2882 Estrellas";4;Estampado;revisar
+"2884 Corazón";4;Estampado;
+"2885 Pet Shop";4;Estampado;revisar
+"2886 Flor Arcoiris";4;Estampado;
+"2887 Hojas";4;Estampado;revisar
+"2889 Incisivo";4;Estampado;revisar
+"Amarillo A.V. + Naranja A.V.";4;"Naranja, Amarillo, Flúor";
+Azafata/Marino;4;"Azul marino, Azul";
+"Azul/ Gris.";4;"Gris, Azul";
+"azul luz de luna";4;Azul;
+"AZUL NAVY/AMARILLO FLUOR";4;"Azul marino, Amarillo, Flúor";
+"AZUL NAVY/NARANJA FLUOR";4;"Azul marino, Naranja, Flúor";
+"Azul real/Marino";4;"Azul marino, Azul";
+"Beige/ Marrón";4;"Beige, Marrón";
+"Blanco / Azul";4;"Blanco, Azul";
+Blanco/Marino;4;"Blanco, Azul marino";
+"Blanco / naranja";4;"Blanco, Naranja";
+Blanco/Pistacho;4;"Blanco, Verde";
+"Blanco / Verde";4;"Blanco, Verde";
+"Blanco vivo Blanco";4;Blanco;
+"Blanco vivo Negro";4;"Negro, Blanco";
+"c/826 Vaquero Marino";4;"Azul marino";
+"Denim Azul";4;Azul;
+"Gris/ Gris";4;Gris;
+"Gris Antracita";4;Gris;
+"Gris Oscuro/ Negro /Verde Lima FW2758";4;"Negro, Gris, Verde";
+HELIO;4;;"sin familia"
+Jean;4;Azul;
+Lavanda;4;Morado;
+"Marino+Verde Flúor";4;"Azul marino, Verde, Flúor";
+"Marrón verde Caza";4;"Verde, Marrón";
+"Naranja A.V. + Amarillo A.V.";4;"Naranja, Amarillo, Flúor";
+"Naranja A.V/Negro";4;"Negro, Naranja, Flúor";
+Natural;4;Beige;revisar
+"Negro/ Gris";4;"Negro, Gris";
+"Negro / Marron";4;"Negro, Marrón";
+"Negro / verde";4;"Negro, Verde";
+"Negro vivo Granate";4;"Negro, Granate";
+"Negro vivo Negro";4;Negro;
+"Plomo oscuro/ Gris Vigore";4;Gris;
+"RAYA AZULINA";4;"Azul, Estampado";
+Rojo/Blanco;4;"Blanco, Rojo";
+"Rosa/ 6425";4;Rosa;
+Sir;4;;"sin familia"
+Tostado;4;Marrón;revisar
+Vainilla;4;Beige;
+Verde/Marron;4;"Verde, Marrón";
+Vison;4;Marrón;revisar
+Wine;4;Granate;
+"14 verde esmeralda";3;Verde;
+"28 turquesa claro";3;Turquesa;
+"34 buganvilla";3;Rosa;
+"37 Rosa Magenta";3;Rosa;
+"39 azul oceano";3;Azul;
+"40 Fucsia";3;Rosa;
+"53 rosa fresa";3;Rosa;
+"58 Gris vigoré";3;Gris;
+"71 azul cielo";3;Celeste;
+"101 Natural";3;Beige;revisar
+"106 Rosa";3;Rosa;
+"112 Burdeos";3;Granate;
+"132 blanco vintage";3;Blanco;
+"134 Plana Fucsia";3;Rosa;
+"141 Crema";3;Beige;
+"141-Rosa pálido";3;Rosa;
+"143 Agua Marina";3;Turquesa;
+"149 Verde caqui";3;Verde;
+"160 opalo";3;Verde;revisar
+"205 Azul";3;Azul;
+"219 Arena oscuro";3;Beige;
+"228 Azul Oscuro";3;"Azul marino";
+"238 Ultramarino";3;Azul;
+"243 Negro Vigoré";3;Negro;
+"280 Verde manzana";3;Verde;
+300-Ash;3;Gris;revisar
+"348 - Antracita mezcla";3;Gris;
+"384 Gris oscuro";3;Gris;
+"398 Chocolate";3;Marrón;
+"630 Blanco/Azul Marino";3;"Blanco, Azul marino";
+"835 Tejano Persia";3;Azul;
+"2877 Sonrisa";3;Estampado;revisar
+"2879 Cats";3;Estampado;
+"4062 Arcoiris";3;Estampado;
+"5149 -multicolor";3;Estampado;
+"Amarillo A.V + Blanco";3;"Blanco, Amarillo, Flúor";
+"Amarillo A.V. + Verde oscuro";3;"Verde, Amarillo, Flúor";
+"Amarillo AV/ Negro";3;"Negro, Amarillo, Flúor";
+"AMARILLO CURRY";3;Amarillo;
+Artic;3;Celeste;revisar
+"Azafata/Negro WF2620";3;"Negro, Azul";
+"Azul marino oscuro";3;"Azul marino";
+"Azul Real";3;Azul;
+"Azul zen";3;Azul;
+"Beige / marron";3;"Beige, Marrón";
+"BG (bottle green)";3;Verde;
+"Blanco / amarillo AV";3;"Blanco, Amarillo, Flúor";
+"Blanco/ Azul";3;"Blanco, Azul";
+Blanco/Azul/Marino;3;"Blanco, Azul marino, Azul";
+Blanco/Fucsia;3;"Blanco, Rosa";
+"Blanco/Gris antracita";3;"Blanco, Gris";
+Blanco/lila;3;"Blanco, Morado";
+Blanco/Verde;3;"Blanco, Verde";
+Burdeos.;3;Granate;
+"C/5101 Olivas";3;Estampado;revisar
+"Camuflaje Gris/Negro";3;"Negro, Gris, Estampado";
+"Camuflaje Marron";3;"Marrón, Estampado";
+Celeste/Blanco;3;"Blanco, Celeste";
+"Ceniza/ 159800";3;Gris;
+"DG (dark grey)";3;Gris;
+"DNV (denim)";3;Azul;
+Doctor;3;Estampado;
+Fantasy;3;Estampado;
+Francia;3;;"sin familia"
+"GR (green)";3;Verde;
+"Gris + Naranja A.V.";3;"Gris, Naranja, Flúor";
+"Gris+Rojo+Amarillo A.V.";3;"Gris, Rojo, Amarillo, Flúor";
+"Gris/Marino WF2620";3;"Gris, Azul marino";
+"Gris oscuro/Gris claro";3;Gris;
+"Gris oscuro/ Negro";3;"Negro, Gris";
+Hearts;3;Estampado;
+Italia;3;;"sin familia"
+Jeans;3;Azul;
+Marfil;3;Beige;
+"Marino+Rojo+Amarillo A.V.";3;"Azul marino, Rojo, Amarillo, Flúor";
+Marron/Beige;3;"Beige, Marrón";
+Mostaza;3;Amarillo;
+"Naranja A.V. + Gris";3;"Gris, Naranja, Flúor";
+"Negro/ 2137";3;Negro;
+"Negro/ Gris WF2620";3;"Negro, Gris";
+Negro/Turquesa;3;"Negro, Turquesa";
+"Negro C2717";3;Negro;
+"Negro tejano";3;Negro;
+Optol;3;;"sin familia"
+Pepper;3;;"sin familia"
+Puppies;3;Estampado;
+"Raya celeste 303";3;"Celeste, Estampado";
+"Rayas Negro / Gris";3;"Negro, Gris, Estampado";
+Rojo/Amarillo;3;"Rojo, Amarillo";
+"Rojo / Negro";3;"Negro, Rojo";
+"Rojo baya";3;Rojo;
+"Rosa / Fucsia";3;Rosa;
+"rosa claro";3;Rosa;
+Royal/Blanco;3;"Blanco, Azul";
+"royal blue";3;Azul;
+Stone;3;Beige;
+Sweet;3;;"sin familia"
+Tartan;3;Estampado;
+Verde/Marino;3;"Azul marino, Verde";
+"Verde/Naranja A.v";3;"Verde, Naranja, Flúor";
+"Verde oscuro + Naranja A.V.";3;"Verde, Naranja, Flúor";
+Vigore;3;Gris;
+"7 Blanco";2;Blanco;
+"15 celeste bahia";2;Celeste;
+"21 mostaza";2;Amarillo;
+"22 naranja claro";2;Naranja;
+"25 verde lima";2;Verde;
+"28 Pistacho";2;Verde;
+"31 azul fresa";2;Rosa;
+"42 Gris Oscuro";2;Gris;
+"54 mandarina";2;Naranja;
+0063H;2;;"sin familia"
+"71 Purpura";2;Morado;
+"98 verde menta";2;Verde;
+"103 Azulina";2;Azul;
+114-Beige;2;Beige;
+"116 Naranja";2;Naranja;
+"116-Beige matizado";2;Beige;
+"118 Verde botella";2;Verde;
+"121 Verde Oliva";2;Verde;
+"123 Beige cuerda";2;Beige;
+"128 Albero";2;Amarillo;
+"136 Morado";2;Morado;
+"136-Rosa orquídea";2;Rosa;
+"138 Frambuesa";2;Rosa;
+140-Fucsia;2;Rosa;
+"151-Rosa jaspeado";2;Rosa;
+"153 Azul petróleo";2;Azul;
+"0156 Blanco/Verde Botella";2;"Blanco, Verde";
+"159 Azul Navy";2;"Azul marino";
+"161 - Rojo Vivo";2;Rojo;
+"235 Lima Push";2;Verde;
+"236 Agua Marina";2;Turquesa;
+"240 Azul Claro";2;Celeste;
+244-Denim;2;Azul;
+"245 NEGRO VIGORE";2;Negro;
+"259-Verde jaspeado claro";2;Verde;
+"263 Celeste";2;Celeste;
+"264 Fucsia";2;Rosa;
+"272-Verde pradera";2;Verde;
+"280-Verde manzana";2;Verde;
+"291 - Green Empire";2;Verde;
+"294 Yellow green";2;Verde;
+"301 Orange";2;Naranja;
+"381-Gris ratón";2;Gris;
+400-Naranja;2;Naranja;
+"661 Blanco/Frambuesa";2;"Blanco, Rosa";
+"662 Blanco/Verde";2;"Blanco, Verde";
+"700 blanco";2;Blanco;
+"809 Azul Marino";2;"Azul marino";
+"873 verde -blanco";2;"Blanco, Verde";
+"2991 - Jersey Renos";2;Estampado;revisar
+"2992 - Regalos Navidad";2;Estampado;revisar
+"5148 corazón rosa";2;"Rosa, Estampado";
+"5154 Mix México";2;Estampado;revisar
+"72007067 Camuflaje";2;Estampado;
+ALCACHOFA;2;Verde;
+"Amarillo A.V + Negro";2;"Negro, Amarillo, Flúor";
+"Amarillo A.V. + Azulina";2;"Azul, Amarillo, Flúor";
+"Amarillo A.V. + Rojo";2;"Rojo, Amarillo, Flúor";
+"Amarillo A.V. + Verde";2;"Verde, Amarillo, Flúor";
+"Amarillo A.V/Rojo";2;"Rojo, Amarillo, Flúor";
+"Amarillo Av/ Verde oscuro";2;"Verde, Amarillo, Flúor";
+"Amarillo claro";2;Amarillo;
+Americana;2;;"sin familia"
+angora;2;;"sin familia"
+Arena.;2;Beige;
+"Azafata/Negro WF2650";2;"Negro, Azul";
+"Azul/ Gris";2;"Gris, Azul";
+Azul/Marino;2;"Azul marino, Azul";
+"Azul azafata";2;Azul;
+"Azul Camuflaje";2;"Azul, Estampado";
+"Azul denim/ 6430";2;Azul;
+"AZUL ELECTRICO";2;Azul;
+"Azulina/ 103";2;Azul;
+"Azulina/Amarillo A.V";2;"Azul, Amarillo, Flúor";
+"AZULINA/AMARILLO FLUOR";2;"Azul, Amarillo, Flúor";
+Azulina/Gris;2;"Gris, Azul";
+Azulina/Marino;2;"Azul marino, Azul";
+Azulina/Negro;2;"Negro, Azul";
+"AZUL NAVY/NEGRO";2;"Negro, Azul marino";
+"Azul oscuro";2;"Azul marino";
+"Beige/ Negro";2;"Negro, Beige";
+"Beige/Negro WF2617";2;"Negro, Beige";
+"BEIGE / VERDE";2;"Verde, Beige";
+"Beige Spotted";2;"Beige, Estampado";
+"Blanco/ 101";2;Blanco;
+Blanco/Amarillo;2;"Blanco, Amarillo";
+"Blanco/ Beige";2;"Blanco, Beige";
+Blanco/Blanco;2;Blanco;
+Blanco/dorado;2;"Blanco, Amarillo";
+Blanco/plateado;2;"Blanco, Gris";
+Blanco/Rojo;2;"Blanco, Rojo";
+"Bon bon";2;Estampado;
+"BRW (BROWN W)";2;Marrón;
+"C/ 101";2;;"sin familia"
+"C/104 Marino";2;"Azul marino";
+"C/433 Raya Lila / Lila";2;"Morado, Estampado";
+C/775;2;;"sin familia"
+"C/2823 Mascotas";2;Estampado;revisar
+"C/2827 Plumas";2;Estampado;revisar
+"C/2829 Bocas";2;Estampado;revisar
+"C/2833 Lazos";2;Estampado;
+"C/2841 Huellas";2;Estampado;
+"C/2844 Cruces";2;Estampado;revisar
+"C/2861 Ovejas";2;Estampado;revisar
+"C/2865 Huesos";2;Estampado;
+"C/2866 Lazo Rosa";2;"Rosa, Estampado";
+"C/2867 Lazo Azul";2;"Azul, Estampado";
+"CA (cardinal)";2;Rojo;revisar
+Celeste/107;2;Celeste;
+"Celeste / amarillo AV";2;"Celeste, Amarillo, Flúor";
+"Celeste/ C3400";2;Celeste;
+"Celeste/ Gris";2;"Gris, Celeste";
+Celeste/Negro;2;"Negro, Celeste";
+Cobre;2;Marrón;
+Colorado;2;;"sin familia"
+COROLA;2;;"sin familia"
+CRAYON;2;Estampado;
+CUBA;2;;"sin familia"
+"DB (dark blue)";2;"Azul marino";
+"Denim vigore";2;"Gris, Azul";
+DENTIK;2;Estampado;
+DESEO;2;;"sin familia"
+"DGM (dark grey melange)";2;Gris;
+"DIGITAL FRAMBUESA";2;Rosa;
+"DIGITAL MARINO";2;"Azul marino";
+"DIVINE ARENA";2;Beige;
+"DIVINE CELESTE";2;Celeste;
+EMOJI;2;Estampado;
+Estampado;2;Estampado;
+"Estampado Corazones azules";2;"Azul, Estampado";
+"Estampado Corazones rosas";2;"Rosa, Estampado";
+"Estampado dental";2;Estampado;
+"Estampado Lio";2;Estampado;
+Flames;2;Estampado;
+"Fucsia/ B6930";2;Rosa;
+fucsia/gris;2;"Gris, Rosa";
+Gold;2;Amarillo;
+Granate/6424;2;Granate;
+Graphic;2;Estampado;
+"Grey Melange";2;Gris;
+"Grey Stripe New";2;"Gris, Estampado";
+"Gris + Negro";2;"Negro, Gris";
+Gris/Azulina;2;"Gris, Azul";
+"Gris/ B6930";2;Gris;
+Gris/Gris;2;Gris;
+"Gris/Negro/Naranja A.v";2;"Negro, Gris, Naranja, Flúor";
+"Gris/Negro/Verde flúor";2;"Negro, Gris, Verde, Flúor";
+"Gris/Negro WF2616";2;"Negro, Gris";
+"gris jaspeado";2;Gris;
+"Gris marengo / 139";2;Gris;
+"GRIS MINERAL/NEGRO";2;"Negro, Gris";
+"Gris Oscuro/Negro/ Verde lima WF2750";2;"Negro, Gris, Verde";
+"Gris Oscuro/ Negro/ Verde lima WF2752";2;"Negro, Gris, Verde";
+"Gris piedra/ CC1417";2;Gris;
+"Gris plata";2;Gris;
+"Gris topo";2;Gris;
+Ibicus;2;Estampado;
+Iron;2;;"sin familia"
+Jap;2;;"sin familia"
+"Jeans/ 208207F";2;Azul;
+KALINDA;2;;"sin familia"
+"Kely green";2;Verde;
+Khaki;2;Beige;revisar
+Khaki.;2;Beige;revisar
+"LM (lime)";2;Verde;
+"LS (lime stone)";2;Beige;
+Marengo/Negro;2;"Negro, Gris";
+"Marino/ 1413";2;"Azul marino";
+"Marino/ 2254";2;"Azul marino";
+"Marino/ 5009006C";2;"Azul marino";
+"Marino/Azafata WF2858";2;"Azul marino, Azul";
+"Marino / azul";2;"Azul marino, Azul";
+Marino/Blanco;2;"Blanco, Azul marino";
+"Marino/ C104";2;"Azul marino";
+"Marino/Gris claro";2;"Gris, Azul marino";
+"Marino/Gris WF2616";2;"Gris, Azul marino";
+"Marino/Marino Oscuro/ Rojo AV WF2750";2;"Azul marino, Rojo, Flúor";
+"Marino/ Marino Oscuro/ Rojo AV WF2752";2;"Azul marino, Rojo, Flúor";
+"Marino / Naranja Fluor";2;"Azul marino, Naranja, Flúor";
+Marino/Negro;2;"Negro, Azul marino";
+"Marino/ Negro.";2;"Negro, Azul marino";
+"Marino 97560";2;"Azul marino";
+"Marrón/ Negro";2;"Negro, Marrón";
+"Marrón tostado";2;Marrón;
+Melocotón/B6950;2;Naranja;
+Menta;2;Verde;
+"MGW (MINT GREEN W)";2;Verde;
+"Morado / blanco";2;"Blanco, Morado";
+"Mostaza / verde";2;"Verde, Amarillo";
+"Naranja A.V. + Verde oscuro";2;"Verde, Naranja, Flúor";
+"Naranja AV/ C3933";2;"Naranja, Flúor";
+"Naranja AV / Negro";2;"Negro, Naranja, Flúor";
+"Natural + Cuero";2;"Beige, Marrón";revisar
+"Negro + Cuero";2;"Negro, Marrón";
+"Negro + Ecopiel Negro";2;Negro;
+"Negro / 5009002C";2;Negro;
+Negro/Azulina;2;"Negro, Azul";
+"Negro/ B6850";2;Negro;
+Negro/Beige;2;"Negro, Beige";
+Negro/dorado;2;"Negro, Amarillo";
+"Negro / Gris";2;"Negro, Gris";
+"Negro/Gris WF2617";2;"Negro, Gris";
+Negro/plateado;2;"Negro, Gris";
+"Negro/Rosa Flúor";2;"Negro, Rosa, Flúor";
+"NEGRO / TEJA";2;"Negro, Marrón";revisar
+NEURONAL;2;Estampado;
+"NYW (NAVY W)";2;"Azul marino";
+ORBIS;2;;"sin familia"
+Oro;2;Amarillo;
+PEREZ;2;;"sin familia"
+Petróleo;2;Azul;revisar
+PISADAS;2;Estampado;
+Plata;2;Gris;
+PORTO;2;;"sin familia"
+"RAYA CAMEL";2;"Marrón, Estampado";
+"RAYA CELESTE";2;"Celeste, Estampado";
+"Raya verde 404";2;"Verde, Estampado";
+Rojo/Gris;2;"Gris, Rojo";
+"Rojo Av/ C3837";2;"Rojo, Flúor";
+"ROJO CIRUELA";2;Rojo;
+RONRONE;2;;"sin familia"
+"Rosa Fluor";2;"Rosa, Flúor";
+"SKW (SKY W)";2;Celeste;
+Spezie;2;;"sin familia"
+Square;2;;"sin familia"
+STARS;2;Estampado;
+TECKEL;2;Estampado;
+TOSCANA;2;;"sin familia"
+"Toul de Jouy Negro";2;"Negro, Estampado";
+TULIPANES;2;Estampado;
+"Turquesa 623";2;Turquesa;
+Vaquero/Beige;2;"Azul, Beige";
+"VAQUERO MARINO";2;"Azul marino";
+"Verde agua/ 155";2;Verde;
+"Verde botella + Amarillo A.V.";2;"Verde, Amarillo, Flúor";
+"Verde caza + Amarillo a.v.";2;"Verde, Amarillo, Flúor";
+"Verde Caza/ Marrón";2;"Verde, Marrón";
+"Verde caza/Negro/Naranja A.v";2;"Negro, Verde, Naranja, Flúor";
+"Verde oscuro + Amarillo A.V.";2;"Verde, Amarillo, Flúor";
+"Verde pradera";2;Verde;
+VITAL;2;;"sin familia"
+"Vivo Granate";2;Granate;
+"WHW (WHITE W)";2;Blanco;
+"Zafiro/ 834";2;Azul;
+"ZC (zinc)";2;Gris;
+"00 Negro";1;Negro;
+"02 Verde";1;Verde;
+"07 Blanco";1;Blanco;
+"021 Blanco";1;Blanco;
+"23 fucsia";1;Rosa;
+"24 rojo coral";1;Rojo;
+"26 morado";1;Morado;
+"33 Piedra";1;Beige;
+"33A - Dino";1;Estampado;
+"35A - Color Skulls";1;Estampado;
+"37A - Puppies";1;Estampado;
+0037H;1;;"sin familia"
+0038H;1;;"sin familia"
+0041H;1;;"sin familia"
+0044H;1;;"sin familia"
+0046H;1;;"sin familia"
+0047H;1;;"sin familia"
+0049H;1;;"sin familia"
+0051H;1;;"sin familia"
+0052H;1;;"sin familia"
+"58 gris hielo";1;Gris;
+"59 Gris oscuro";1;Gris;
+"62 azul ultramar";1;Azul;
+"066-C Doggie";1;Estampado;revisar
+"67 burdeos";1;Granate;
+"68 Morado";1;Morado;
+"074 -C Camo";1;Estampado;
+"079-C Benji";1;Estampado;revisar
+"080-C Health";1;Estampado;revisar
+"081-C Earth";1;Estampado;revisar
+"100 White";1;Blanco;
+"103 Sand";1;Beige;
+"104 - Off White";1;Blanco;
+"104 Marrón";1;Marrón;
+"110 Gris / Azul Marino";1;"Gris, Azul marino";
+"125 Fucsia";1;Rosa;
+"126 - Dark Beige";1;Beige;
+"138 Rosa Flash";1;Rosa;
+"142 Arena";1;Beige;
+"144 Berenjena";1;Morado;
+"145 Verde petróleo";1;Verde;
+"151 Camel";1;Marrón;
+"0155 Blanco/Marino";1;"Blanco, Azul marino";
+"0157 Blanco/Granate";1;"Blanco, Granate";
+"161 Rojo vivo";1;Rojo;
+"164 Burdeos medio";1;Granate;
+"170 Rosa antiguo";1;Rosa;
+"199 Artic Blue";1;Celeste;
+"200 Black";1;Negro;
+"201 Dark Grey";1;Gris;
+"0201 Negro/Blanco";1;"Negro, Blanco";
+"202 Heather Grey";1;Gris;
+"0202 Negro/Negro";1;Negro;
+"231 Agua Marina";1;Turquesa;
+"232 Azulina";1;Azul;
+"247 Azul Marino Vigore";1;"Azul marino";
+"248 Royal Vigoré";1;Azul;
+"256 Azul Royal";1;Azul;
+"292 Frozen Green";1;Verde;
+"300 Amarillo";1;Amarillo;
+"305 Gold";1;Amarillo;
+"309 Agua Marina";1;Turquesa;
+321-Aqua;1;Turquesa;
+"341 Gris Franela";1;Gris;
+"373 - Antracita Oscuro";1;Gris;
+"385 Grafito";1;Gris;
+"400 Rojo";1;Rojo;
+"403 Wine";1;Granate;
+"403-Naranja tostado";1;Naranja;
+"406 Fucsia";1;Rosa;
+"408 Medium orange";1;Naranja;
+"409 Peach";1;Naranja;
+"410 Pale Rose";1;Rosa;
+"414 Fresh Coral";1;Naranja;revisar
+"464 Colored Pieces Kids IV";1;Estampado;revisar
+"481 Rosa vivos raso";1;Rosa;
+"501 Sky Blue";1;Celeste;
+"502 Royal Blue";1;Azul;
+"0503 Royal/Amarillo";1;"Azul, Amarillo";
+"505 Atoll";1;Turquesa;
+"509 Blue Fog";1;Azul;
+"510 Denim Blue";1;Azul;
+"511 Purple";1;Morado;
+"512 Deep Navy";1;"Azul marino";
+"515 Turquesa";1;Turquesa;
+"569 Beige vivos raso";1;Beige;
+"570 Blanco vivos raso";1;Blanco;
+"600 Kelly Green";1;Verde;
+"601 Verde kaki";1;Verde;
+"602 Verde Botella";1;Verde;
+"604 lime";1;Verde;
+"612 BLACK SPORT VI";1;Negro;
+"613 Sage";1;Verde;
+"614 Kaki Sport VI";1;Beige;revisar
+"615 RED SPORT VI";1;Rojo;
+"616 Green Sport VI";1;Verde;
+"617 Pink Sport VI";1;Rosa;
+"625 - RAYA DIPLOMATICA";1;Estampado;
+701-Lila;1;Morado;
+"704 PREFORMED GREY V";1;Gris;
+"712 Morado oscuro";1;Morado;
+"794 azul - blanco";1;"Blanco, Azul";
+"807 Gris Claro";1;Gris;
+"808 Gris Oscuro";1;Gris;
+"859 Lila - blanco";1;"Blanco, Morado";
+"869 CarboGrey/Black";1;"Negro, Gris";
+"870 Army/Dark Army";1;Verde;
+"904 Blanco / Azul Marino";1;"Blanco, Azul marino";
+"907 Arena vigoré";1;Beige;
+"908 Rojo / Blanco";1;"Blanco, Rojo";
+"912 French Marino / Blanco";1;"Blanco, Azul marino";
+"913 Azul royal / Blanco";1;"Blanco, Azul";
+"930 Blanco / Aqua";1;"Blanco, Turquesa";
+"932 Gris Mezcla / Naranja";1;"Gris, Naranja";
+"935 Negro / Blanco";1;"Negro, Blanco";
+"946 Verde Bosque / Blanco";1;"Blanco, Verde";
+"988 Uva";1;Morado;
+"1501 Verde Militar/Blanco";1;"Blanco, Verde";
+"2874 Aprendiendo";1;Estampado;revisar
+"2888 Ramas";1;Estampado;revisar
+"2892 Niños";1;Estampado;revisar
+"2893 Worry";1;Estampado;revisar
+"2924 - DESEO";1;Estampado;revisar
+"2936 - STICKERS";1;Estampado;revisar
+5146;1;;"sin familia"
+5147;1;;"sin familia"
+"5151 - estrellas";1;Estampado;revisar
+"5152 - estrellas";1;Estampado;revisar
+"5153 - pincelada";1;Estampado;revisar
+"5501 Marino/Blanco";1;"Blanco, Azul marino";
+"5796 Granate/Amarillo Golden";1;"Granate, Amarillo";
+"6001 Rojo/Blanco";1;"Blanco, Rojo";
+"9801 VerdeMenta/Blanco";1;"Blanco, Verde";
+"010355 Blanco/Amarillo/Marino";1;"Blanco, Azul marino, Amarillo";
+"12001 Coral/Blanco";1;"Blanco, Naranja";revisar
+"014702 Blanco/Gris/Negro";1;"Negro, Blanco, Gris";
+"016005 Blanco/Rojo/Royal";1;"Blanco, Azul, Rojo";
+"1003001a Flores Blanca";1;"Blanco, Estampado";
+"1003002c Flores Negra";1;"Negro, Estampado";
+"1003002x Flores Rosas";1;"Rosa, Estampado";
+"11901032 Rayas";1;Estampado;
+"11901035 Corazón";1;Estampado;
+"11901038 Figuras";1;Estampado;revisar
+"72007040 Azul puntillos";1;"Azul, Estampado";
+"72007058 Arcoiris";1;Estampado;
+"72007064 Colegio";1;Estampado;revisar
+"72007065 Verde";1;Verde;
+"72007068 Azul Marino";1;"Azul marino";
+ABC;1;;"sin familia"
+"Agua / Blanco";1;Blanco;
+Aguamarina.;1;Turquesa;
+"Agua marina/ 143";1;Turquesa;
+Albero/128;1;Amarillo;
+"Albero/ 130";1;Amarillo;
+"Amarillo/ 659";1;Amarillo;
+"Amarillo/ B6930";1;Amarillo;
+"Amarillo A.V.";1;"Amarillo, Flúor";
+"Amarillo Av/ B3795";1;"Amarillo, Flúor";
+"Amarillo AV/ C3933";1;"Amarillo, Flúor";
+"Amarillo AV/ Gris Oscuro C2715";1;"Gris, Amarillo, Flúor";
+"Amarillo AV/ Naranja AV";1;"Naranja, Amarillo, Flúor";
+"Amarillo Claro/333";1;Amarillo;
+"Amarillo Claro/589";1;Amarillo;
+"America / 610011";1;;"sin familia"
+Animales;1;Estampado;
+"AQ (aqua)";1;Turquesa;
+"Arena/ 205900";1;Beige;
+"Arena/ 778900";1;Beige;
+Arena/Gris;1;"Gris, Beige";
+Astronauta;1;Estampado;
+AVELLANA;1;Marrón;
+"Azafata/ B6850";1;Azul;
+"Azafata/ B6920";1;Azul;
+azafata/celeste;1;"Azul, Celeste";
+azafata/fucsia;1;"Azul, Rosa";
+Azafata/Gris;1;"Gris, Azul";
+"Azafata/Negro WF2617";1;"Negro, Azul";
+Azafata/rojo;1;"Azul, Rojo";
+"Azul (Poliéster)";1;Azul;
+Azul+Celeste;1;"Azul, Celeste";
+"Azul- Dance";1;Azul;
+"Azul / 8262";1;Azul;
+"Azul/ Dance Plus";1;Azul;
+"Azul / Gris oscuro";1;"Gris, Azul";
+"Azul/ Siena t";1;Azul;
+"Azul CC1985B 31";1;Azul;
+"Azul Claro / Negro";1;"Negro, Celeste";
+"Azul Denim / Marrón";1;"Azul, Marrón";
+"Azul Ducados";1;Azul;
+"Azul eléctrico/blanco";1;"Blanco, Azul";
+"Azul Grisaceo/ 159800";1;Gris;
+Azulina/333;1;Azul;
+Azulina/589;1;Azul;
+"Azulina/ B6851";1;Azul;
+"Azulina/ B6910";1;Azul;
+"azulina/gris claro";1;"Gris, Azul";
+Azulina/Rojo;1;"Azul, Rojo";
+"Azulina Vigore";1;Azul;
+"Azul Marino/Azulina";1;"Azul marino, Azul";
+"Azul Marino/Verde flúor";1;"Azul marino, Verde, Flúor";
+"Azul oscuro / negro";1;"Negro, Azul marino";
+"AZUL ROYAL/BLANCO";1;"Blanco, Azul";
+"AZUL ROYAL/NEON CORAL";1;"Azul, Naranja, Flúor";revisar
+B9850;1;;"sin familia"
+B9851;1;;"sin familia"
+B9852;1;;"sin familia"
+B9853;1;;"sin familia"
+B9854;1;;"sin familia"
+B9855;1;;"sin familia"
+B9856;1;;"sin familia"
+B9857;1;;"sin familia"
+"Beige- Dance";1;Beige;
+"Beige/ 8044";1;Beige;
+"Beige / 449700";1;Beige;
+Beige/amarillo;1;"Amarillo, Beige";
+"Beige/ Dance Plus";1;Beige;
+"Beige/ Marrón 1982B 32";1;"Beige, Marrón";
+"Beige/ Negro WF2620";1;"Negro, Beige";
+"Beige/Negro WF2650";1;"Negro, Beige";
+"Beige/ Siena t";1;Beige;
+"Beige/ Vaquero M721";1;"Azul, Beige";
+"Beige Arena/ CC1417";1;Beige;
+"Beige Arena/ CC1465 D32";1;Beige;
+"Beige Arena/ CC1467";1;Beige;
+"Black denim";1;Negro;
+"BLACK JEANS";1;Negro;
+"Black Piping";1;Negro;
+"Black Spotted";1;"Negro, Estampado";
+"Blanco+Rombos Gris/Azul CC1417 DP32";1;"Blanco, Gris, Azul, Estampado";
+"Blanco+Rombos Salmón/ Verde CC1467 DP32";1;"Blanco, Verde, Rosa, Estampado";
+"Blanco- Dance";1;Blanco;
+"Blanco/ 2137";1;Blanco;
+"Blanco/ 2253";1;Blanco;
+"Blanco/ 3019";1;Blanco;
+"Blanco/ 3022";1;Blanco;
+"Blanco/ 3036";1;Blanco;
+"Blanco/ 4148";1;Blanco;
+"Blanco/ 6425";1;Blanco;
+"Blanco / 8043";1;Blanco;
+"Blanco/ 8044";1;Blanco;
+"Blanco / 8820";1;Blanco;
+"Blanco / 11500";1;Blanco;
+"Blanco /113604";1;Blanco;
+"Blanco/ 113613";1;Blanco;
+"Blanco/ 159800";1;Blanco;
+"Blanco/ 5009001A";1;Blanco;
+"Blanco / Antracita";1;"Blanco, Gris";
+BLANCO/AQUA;1;"Blanco, Turquesa";
+"BLANCO/AZUL MARINO";1;"Blanco, Azul marino";
+"Blanco/ B6850";1;Blanco;
+"Blanco/ B6851";1;Blanco;
+"Blanco/ B6910";1;Blanco;
+"Blanco/ B6920";1;Blanco;
+"Blanco /B6930";1;Blanco;
+Blanco/B6950;1;Blanco;
+"Blanco / Beige";1;"Blanco, Beige";
+"Blanco/ C3400";1;Blanco;
+"Blanco/ CC1465 D36";1;Blanco;
+blanco/chocolate;1;"Blanco, Marrón";
+"Blanco/ Dance Plus";1;Blanco;
+"Blanco/ Gris 1982B 32";1;"Blanco, Gris";
+"Blanco/Gris claro/Turquesa claro B6951";1;"Blanco, Gris, Turquesa";
+"Blanco / lila";1;"Blanco, Morado";
+"Blanco/ Malva.";1;"Blanco, Morado";
+"Blanco / morado";1;"Blanco, Morado";
+blanco/naranja;1;"Blanco, Naranja";
+blanco/negro;1;"Negro, Blanco";
+"Blanco/ Siena";1;Blanco;
+"Blanco/ Siena P";1;Blanco;
+"Blanco/ Siena t";1;Blanco;
+"Blanco / Turquesa";1;"Blanco, Turquesa";
+"blanco/verde militar";1;"Blanco, Verde";
+"Blanco Antiestático";1;Blanco;
+"Blanco B3010";1;Blanco;
+"Blanco con dibujos de colores";1;"Blanco, Estampado";
+"Blanco natural";1;Blanco;
+"BLANCO VINTAGE";1;Blanco;
+"BLANCO ÓPTICO";1;Blanco;
+"Bon Bon / 600014";1;Estampado;
+"Bordeaux / 5009003C";1;Granate;
+"Bordeaux Piping";1;Granate;
+borgoña;1;Granate;
+"Bosque verde/ Marrón";1;"Verde, Marrón";
+"Bosque verde/ Verde caza";1;Verde;
+"Botón Burdeos";1;Granate;
+"Botón Marino";1;"Azul marino";
+"Botón Negro";1;Negro;
+"Burdeos (Poliéster)";1;Granate;
+Burdeos/333;1;Granate;
+Burdeos/589;1;Granate;
+"C/ 001";1;;"sin familia"
+"C/001 Negro";1;Negro;
+"C/ 104";1;;"sin familia"
+"C/ 112";1;;"sin familia"
+"C/ 115";1;;"sin familia"
+"C/ 116";1;;"sin familia"
+"C/116 Naranja";1;Naranja;
+"C/ 117";1;;"sin familia"
+"C/ 119";1;;"sin familia"
+"C/ 122";1;;"sin familia"
+"C/ 123";1;;"sin familia"
+"C/ 124";1;;"sin familia"
+"C/ 127";1;;"sin familia"
+C/133;1;;"sin familia"
+C/136;1;;"sin familia"
+"C/432 Raya marino";1;"Azul marino, Estampado";
+"C/437 Raya azulina / celeste";1;"Azul, Celeste, Estampado";
+"C/439 Raya Gris";1;"Gris, Estampado";
+C/749;1;;"sin familia"
+C/778;1;;"sin familia"
+C/953;1;;"sin familia"
+"C/2826 Globos";1;Estampado;revisar
+"C/2830 Señales";1;Estampado;revisar
+"C/2831 Insecto";1;Estampado;revisar
+"C/2831 Mariquitas";1;Estampado;revisar
+"C/2832 Caritas";1;Estampado;revisar
+"C/2832 Focas";1;Estampado;revisar
+"C/2835 Monstruos";1;Estampado;
+"C/2836 Pinturas";1;Estampado;revisar
+"C/2838 Comic";1;Estampado;
+"C/2840 Grecas";1;Estampado;revisar
+"C/2841 Pisadas";1;Estampado;
+"C/2842 Huellas";1;Estampado;
+"C/2842 Huellas negras";1;"Negro, Estampado";
+"C/2848 Color";1;Estampado;revisar
+"C/ 2849 Estetoscopio";1;Estampado;revisar
+"C/2849 Médico";1;Estampado;revisar
+"C/2849 Termómetro";1;Estampado;revisar
+"C/2851 Formula";1;Estampado;revisar
+"C/ 2851 Moleculas";1;Estampado;revisar
+"C/2857 Animals";1;Estampado;
+"C/ 2861";1;;"sin familia"
+"C/2862 Gatos";1;Estampado;
+"C/2862 Vets";1;Estampado;revisar
+"C/2863 Amor";1;Estampado;revisar
+"C/2863 Corazón";1;Estampado;
+"C/2864 Granja";1;Estampado;revisar
+"C/2865 Calaveras";1;Estampado;
+C/4104;1;;"sin familia"
+"C/4104 Huevos Fritos";1;Estampado;revisar
+C/4111;1;;"sin familia"
+"C/4111 Tapiz";1;Estampado;revisar
+"C/ 4113";1;;"sin familia"
+"C/ 4116";1;;"sin familia"
+"C/4454 Estampado";1;Estampado;
+"C/ 5103 Camuflaje";1;Estampado;
+"C/ 3502149A";1;;"sin familia"
+"C2848/ Colorido";1;Estampado;
+Cacao;1;Marrón;
+"Camel Oscuro";1;Marrón;
+"Camouflage / 600014";1;Estampado;
+"Camuflaje bosque marrón";1;"Marrón, Estampado";
+"Camuflaje Bosque Verde";1;"Verde, Estampado";
+Caqui;1;Beige;revisar
+Caqui/Gris;1;"Gris, Beige";revisar
+"Caramelo Marrón | Natural";1;"Beige, Marrón";revisar
+"Caramelo Marrón | Negro";1;"Negro, Marrón";
+"Caramelo Marrón | Piel Camel / Natural";1;"Beige, Marrón";revisar
+carbón;1;Gris;revisar
+"Celeste/ 107";1;Celeste;
+Celeste/333;1;Celeste;
+Celeste/589;1;Celeste;
+Celeste/amarillo;1;"Celeste, Amarillo";
+celeste/azulina;1;"Azul, Celeste";
+"Celeste/ B6850";1;Celeste;
+"Celeste/ B6920";1;Celeste;
+"Celeste / Blanco";1;"Blanco, Celeste";
+celeste/marino;1;"Azul marino, Celeste";
+"Celeste/ Negro";1;"Negro, Celeste";
+Cian;1;Azul;
+"Cinta C/Crudo";1;Beige;
+"Cinta C/Fucsia";1;Rosa;
+"Cinta C/Negro";1;Negro;
+"Colorado / 600005";1;;"sin familia"
+Colores;1;Estampado;
+Corales;1;;"sin familia"
+"Coral fluor";1;"Naranja, Flúor";revisar
+"Crudo/ CC1986B 21";1;Beige;
+"Crudo/ CC1986B 67";1;Beige;
+"Cuadro azulina 203";1;"Azul, Estampado";
+"CUADRO MARINO";1;"Azul marino, Estampado";
+"Cuadro negro- gris/776";1;"Negro, Gris, Estampado";
+"CUADRO ROJO";1;"Rojo, Estampado";
+"Cuadros marengo+gris";1;"Gris, Estampado";
+"cuadros marino+marino";1;"Azul marino, Estampado";
+"Cuadro verde 205";1;"Verde, Estampado";
+"Daisy / 600014";1;Estampado;
+"Denim/ 6429";1;Azul;
+"Denim Azul/ 1984B 32";1;Azul;
+"Denim Azul/ Ante Marrón CC1981B 28";1;"Azul, Marrón";
+"Denim Azul/ CC1416";1;Azul;
+"Denim Azul/ CC1466";1;Azul;
+"Denim Azul/ CC1980B 28";1;Azul;
+"Denim Azul/ Dry Negro CC1416 D28";1;"Negro, Azul";
+"Denim Azul/ Negro CC1466 D28";1;"Negro, Azul";
+"Denim Azul | Marrón / Burdeos";1;"Azul, Granate, Marrón";
+"Denim Azul | Natural";1;"Azul, Beige";revisar
+"Denim Azul | Negro";1;"Negro, Azul";
+"Denim Azul | Negro / Gris";1;"Negro, Gris, Azul";
+"Denim Beige | Marrón / Burdeos";1;"Granate, Beige, Marrón";
+"Denim Beige | Natural";1;Beige;revisar
+"Denim Beige | Negro";1;"Negro, Beige";
+"Denim Beige | Negro / Gris";1;"Negro, Gris, Beige";
+"Denim Negro / Marrón";1;"Negro, Marrón";
+"Denim Verde | Marrón / Burdeos";1;"Verde, Granate, Marrón";
+"Denim Verde | Natural";1;"Verde, Beige";revisar
+"Denim Verde | Negro";1;"Negro, Verde";
+"Denim Verde | Negro / Gris";1;"Negro, Gris, Verde";
+Dental;1;Estampado;
+Dino;1;Estampado;
+"Dogs & Cats";1;Estampado;
+Dorado;1;Amarillo;
+ecume;1;;"sin familia"
+Enfermera;1;Estampado;
+"Engranaje/ 1012152A";1;Estampado;
+"Engranaje/ 2029152A";1;Estampado;
+"Engranaje/ 7000152A";1;Estampado;
+"Estampada/ 1012151A";1;Estampado;
+"Estampada/ 2029151A";1;Estampado;
+"Estampado/ 2029150A";1;Estampado;
+"Estampado/ 7002150A";1;Estampado;
+"Estampado circulos";1;Estampado;
+"Estampado corazones verdes";1;"Verde, Estampado";
+"Estampado Engranaje/7002152A";1;Estampado;
+"Estampado Lunares";1;Estampado;
+"Estampado Tiburón/ 7002151A";1;Estampado;
+"Flores/ 1012150A";1;Estampado;
+Flores/7000150A;1;Estampado;
+"Flores Negro";1;"Negro, Estampado";
+"Flores Rojas";1;"Rojo, Estampado";
+Flúor;1;Flúor;
+"France / 610010";1;;"sin familia"
+"FRENCH MARINO/BLANCO";1;"Blanco, Azul marino";
+"FRENCH MARINO/ NARANJA FLUOR";1;"Azul marino, Naranja, Flúor";
+Fresa;1;Rojo;revisar
+"Fucsia/ B6950";1;Rosa;
+"FUF (fucsia fluor)";1;"Rosa, Flúor";
+"Gales/ 775";1;Estampado;
+Geko;1;Estampado;
+Girasol;1;Amarillo;
+Grafito;1;Gris;
+"Granate+Rosa Claro";1;"Granate, Rosa";
+"Granate / amarillo A.V";1;"Granate, Amarillo, Flúor";
+"Granate vigore";1;Granate;
+"Graphic /600014";1;Estampado;
+"Grey / 600006";1;Gris;
+"Grey Mix";1;Gris;
+"gris + celeste";1;"Gris, Celeste";
+"Gris+Gris claro";1;Gris;
+"Gris- Dance";1;Gris;
+"Gris/ 701.176223";1;Gris;
+Gris/6427;1;Gris;
+"Gris/ 6430";1;Gris;
+"Gris / 8043";1;Gris;
+"Gris/ 8044";1;Gris;
+"Gris/ 159800";1;Gris;
+"Gris / 2081067C";1;Gris;
+"Gris/ 2082067C";1;Gris;
+"Gris/ 5009067C";1;Gris;
+gris/azafata;1;"Gris, Azul";
+"Gris/ B6850";1;Gris;
+"Gris/ B6920";1;Gris;
+"Gris/Blanco H141530";1;"Blanco, Gris";
+"Gris/ Dance Plus";1;Gris;
+"Gris/ Gris 1982B 32";1;Gris;
+"Gris/Marino WF2617";1;"Gris, Azul marino";
+"Gris/Marino WF2650";1;"Gris, Azul marino";
+"Gris/Negro WF2880";1;"Negro, Gris";
+"Gris/ Siena t";1;Gris;
+"Gris/ Verde Lima";1;"Gris, Verde";
+"Gris Antracita / Amarillo Fluor";1;"Gris, Amarillo, Flúor";
+"Gris claro/ Azafata";1;"Gris, Azul";
+"Gris claro/ B6850";1;Gris;
+"Gris claro/ B6920";1;Gris;
+"Gris claro/ B6930";1;Gris;
+"Gris claro/Gris/Amarillo claro B6951";1;"Gris, Amarillo";
+"Gris claro/gris oscuro";1;Gris;
+"Gris claro/ Marino";1;"Gris, Azul marino";
+"gris claro/negro";1;"Negro, Gris";
+"gris claro/salmón";1;"Gris, Rosa";
+"Gris denim";1;Gris;
+"Gris Hielo/333";1;Gris;
+"Gris Hielo/589";1;Gris;
+"Gris Marengo/Negro";1;"Negro, Gris";
+"Gris Marengo / Negro";1;"Negro, Gris";
+"Gris medio/ 6429";1;Gris;
+"GRIS MESCLA/NARANJA";1;"Gris, Naranja";
+"Gris oscuro+negro+amarillo AV";1;"Negro, Gris, Amarillo, Flúor";
+"Gris Oscuro/ Negro/ Verde lima WF2717";1;"Negro, Gris, Verde";
+"Gris Oscuro/ Negro/ Verde lima WF2720";1;"Negro, Gris, Verde";
+"Gris Oscuro/ Negro/ Verde lima WF2727";1;"Negro, Gris, Verde";
+"Gris Oscuro/ Verde lima WF2700";1;"Gris, Verde";
+"Gris pardo";1;Gris;
+"Gris Piedra/ CC1465 D32";1;Gris;
+"Gris piedra/ CC1467";1;Gris;
+Grosella;1;Rojo;
+"Ice cream";1;Estampado;
+"Indigo denim marrón";1;"Azul, Marrón";
+"Indigo tejano";1;Azul;
+"JEANS / 2081070F";1;Azul;
+"Jeans New";1;Azul;
+"Kaki + Negro";1;"Negro, Beige";revisar
+"Kaki B2010";1;Beige;revisar
+"Kaki CC1985B 31";1;Beige;revisar
+Kamel;1;Marrón;
+Kelly;1;Verde;
+Lavanda/Pistacho;1;"Verde, Morado";
+"Liberty blanco";1;"Blanco, Estampado";
+"Liberty gris";1;"Gris, Estampado";
+"light grey";1;Gris;
+"light khaki";1;Beige;
+"Lila / 8820";1;Morado;
+"lila/verde menta";1;"Verde, Morado";
+Lilla;1;Morado;
+"LMF (lime fluor)";1;"Verde, Flúor";
+M850;1;;"sin familia"
+M851;1;;"sin familia"
+M852;1;;"sin familia"
+M853;1;;"sin familia"
+M854;1;;"sin familia"
+M855;1;;"sin familia"
+M856;1;;"sin familia"
+M857;1;;"sin familia"
+Malva/Marino;1;"Azul marino, Morado";
+"Marfil / 158600";1;Beige;
+"Marfil/ 159800";1;Beige;
+"Marino + Amarillo Flúor";1;"Azul marino, Amarillo, Flúor";
+"Marino + Naranja Flúor";1;"Azul marino, Naranja, Flúor";
+"Marino + Rojo A.V.";1;"Azul marino, Rojo, Flúor";
+"Marino + Verde Lima";1;"Azul marino, Verde";
+Marino/333;1;"Azul marino";
+Marino/589;1;"Azul marino";
+"Marino/ 1415";1;"Azul marino";
+"Marino/ 2138";1;"Azul marino";
+"Marino/ 3036";1;"Azul marino";
+"Marino/Azafata WF2880";1;"Azul marino, Azul";
+"Marino/ B6851";1;"Azul marino";
+"Marino/ B6910";1;"Azul marino";
+"Marino / Blanco";1;"Blanco, Azul marino";
+"Marino/ C3400";1;"Azul marino";
+"Marino/Marino Oscuro/ Rojo A.V WF2717";1;"Azul marino, Rojo, Flúor";
+"Marino/ Marino Oscuro/ Rojo AV WF2720";1;"Azul marino, Rojo, Flúor";
+"Marino/ Marino Oscuro/ Rojo AV WF2727";1;"Azul marino, Rojo, Flúor";
+Marino/Marrón;1;"Azul marino, Marrón";
+"Marino/ Rojo AV WF2700";1;"Azul marino, Rojo, Flúor";
+"marino/turquesa claro";1;"Azul marino, Turquesa";
+"Marino/ Verde flúor";1;"Azul marino, Verde, Flúor";
+"Marino CC1983B 28";1;"Azul marino";
+Mariposas;1;Estampado;
+Marrón+Beige;1;"Beige, Marrón";
+"Marrón / Burdeos";1;"Granate, Marrón";
+"Marrón/ Gris";1;"Gris, Marrón";
+Marrón/Naranja;1;"Naranja, Marrón";
+"Marrón/ Naranja A.V";1;"Naranja, Marrón, Flúor";
+"Marrón transparente/ 1419";1;Marrón;
+marsala;1;Granate;
+"Meadow Green";1;Verde;
+"Melocoton/Blanco/Turquesa claro B6951";1;"Blanco, Turquesa, Naranja";
+"Melocotón/ B6930";1;Naranja;
+"Morado/ 136";1;Morado;
+Morado/333;1;Morado;
+Morado/589;1;Morado;
+"Morado / 8043";1;Morado;
+"Morado / 8262";1;Morado;
+Médicos;1;Estampado;
+Naranja/Gris;1;"Gris, Naranja";
+"Naranja A.V.";1;"Naranja, Flúor";
+"Naranja A.V./Verde caza";1;"Verde, Naranja, Flúor";
+"Naranja A.V/ Verde Caza";1;"Verde, Naranja, Flúor";
+"Naranja AV/ Amarillo AV";1;"Naranja, Amarillo, Flúor";
+"Naranja Av/ B3795";1;"Naranja, Flúor";
+"Naranja AV/ Gris Oscuro C2715";1;"Gris, Naranja, Flúor";
+"Negro+Rombos Gris/Azul CC1417 DP32";1;"Negro, Gris, Azul, Estampado";
+"Negro+Rombos Salmón/ Verde CC1467 DP32";1;"Negro, Verde, Rosa, Estampado";
+"negro + verde menta";1;"Negro, Verde";
+"Negro- Dance";1;Negro;
+Negro/333;1;Negro;
+Negro/589;1;Negro;
+"Negro/ 2253";1;Negro;
+"Negro/ 3001";1;Negro;
+"Negro/ 3019";1;Negro;
+"Negro/ 3022";1;Negro;
+"Negro/ 3036";1;Negro;
+"Negro/ 4145";1;Negro;
+"Negro/ 4147";1;Negro;
+"Negro/ 4148";1;Negro;
+"Negro/ 6423";1;Negro;
+Negro/6424;1;Negro;
+"Negro/ 6425";1;Negro;
+Negro/6426;1;Negro;
+"Negro/Azafata WF2616";1;"Negro, Azul";
+"Negro/ Azul";1;"Negro, Azul";
+"Negro/Azul Marino";1;"Negro, Azul marino";
+"Negro/ B6920";1;Negro;
+"Negro/ B6930";1;Negro;
+Negro/B6950;1;Negro;
+"Negro / burdeos";1;"Negro, Granate";
+"Negro/ CC1465 D36";1;Negro;
+"Negro/ Dance plus";1;Negro;
+negro/fucsia;1;"Negro, Rosa";
+Negro/Gris/Rojo;1;"Negro, Gris, Rojo";
+Negro/Gris/Rojo.;1;"Negro, Gris, Rojo";
+"Negro/ Gris claro";1;"Negro, Gris";
+"Negro/Gris WF2650";1;"Negro, Gris";
+"Negro/Gris WF2858";1;"Negro, Gris";
+Negro/Lavanda;1;"Negro, Morado";
+NEGRO/LIMA;1;"Negro, Verde";
+Negro/Malva;1;"Negro, Morado";
+Negro/Malva/Nazareno;1;"Negro, Morado";
+"Negro/ Naranja AV C2918";1;"Negro, Naranja, Flúor";
+"Negro/ Negro";1;Negro;
+Negro/pistacho;1;"Negro, Verde";
+"Negro/ Rojo C2914";1;"Negro, Rojo";
+"Negro/Rojo WF2858";1;"Negro, Rojo";
+"Negro/Rojo WF2880";1;"Negro, Rojo";
+"Negro/ Siena";1;Negro;
+"Negro/ Siena P";1;Negro;
+"Negro/ Siena T";1;Negro;
+Negro/terracota;1;"Negro, Naranja";
+"Negro/ Verde 1982B 32";1;"Negro, Verde";
+"negro/verde militar";1;"Negro, Verde";
+"Negro C2707";1;Negro;
+"Negro denim";1;Negro;
+"Negro denim mostaza";1;"Negro, Amarillo";
+"Negro S9203";1;Negro;
+"Negro S9233";1;Negro;
+"Negro S9263";1;Negro;
+"New italy";1;;"sin familia"
+"Nobuck Negro";1;Negro;
+"Oliva / Blanco";1;"Blanco, Verde";
+"OR (orange)";1;Naranja;revisar
+Owls;1;Estampado;
+"Pala azul";1;Azul;
+"Pale grey";1;Gris;
+"Peces/ 7000151A";1;Estampado;
+"Piel Camel / Natural";1;"Beige, Marrón";revisar
+"Pistacho/ 127";1;Verde;
+"Pistacho / 8043";1;Verde;
+"PK (pink)";1;Rosa;
+Plata/Fucsia;1;"Gris, Rosa";
+"Pop art";1;Estampado;
+"Pop Art / 600014";1;Estampado;
+"Pop flower";1;Estampado;
+Quadretti;1;Estampado;
+Quiet;1;;"sin familia"
+"Raya azulina 302";1;"Azul, Estampado";
+"Raya burdeos 405";1;"Granate, Estampado";
+"Raya negra";1;"Negro, Estampado";
+"Rojo+negro+amarillo AV";1;"Negro, Rojo, Amarillo, Flúor";
+"Rojo- Dance";1;Rojo;
+"Rojo/ Dance Plus";1;Rojo;
+"Rojo /Gris Oscuro C2716";1;"Gris, Rojo";
+"Rojo/ Gris Oscuro S9202";1;"Gris, Rojo";
+"Rojo/ Gris Oscuro S9232";1;"Gris, Rojo";
+ROJO/NEGRO;1;"Negro, Rojo";
+"Rojo/ Siena t";1;Rojo;
+"Rojo Av/ C3887";1;"Rojo, Flúor";
+"Rojo Coral/333";1;Rojo;
+"Rojo Coral/589";1;Rojo;
+"Rosa con lunares";1;"Rosa, Estampado";
+"rosa fucsia jaspeado";1;Rosa;
+"Rosa intenso";1;Rosa;
+"Rosa vintage";1;Rosa;
+"Roseton vigore";1;Rosa;
+"Royal vigore";1;Azul;
+"RP (raspberry)";1;Rosa;
+S048;1;;"sin familia"
+S049;1;;"sin familia"
+S051;1;;"sin familia"
+Sad;1;;"sin familia"
+Salmón;1;Rosa;
+Salud;1;;"sin familia"
+Scacchi;1;Estampado;
+Silver;1;Gris;
+"Sir/ 600005";1;;"sin familia"
+Spruce;1;Verde;
+tea;1;;"sin familia"
+"Teja CC1985B 31";1;Marrón;revisar
+"Tejano Claro/ 837";1;Azul;
+Tijera;1;Estampado;
+TILO/BLANCO;1;"Blanco, Verde";
+"Toile de Jouy con Marino";1;"Azul marino, Estampado";
+"Toile de Jouy con Negro";1;"Negro, Estampado";
+"Toile de Jouy con Rosa";1;"Rosa, Estampado";
+Tomato;1;Rojo;
+"Tostado/ 1414";1;Marrón;revisar
+"Tostado/ 6429";1;Marrón;revisar
+"Tostado/ 6430";1;Marrón;revisar
+Tucanes;1;Estampado;
+"Turquesa/ 115";1;Turquesa;
+Turquesa/333;1;Turquesa;
+Turquesa/589;1;Turquesa;
+"Turquesa /8820";1;Turquesa;
+turquesa/azafata;1;"Azul, Turquesa";
+"Turquesa/ B6851";1;Turquesa;
+"Turquesa/ B6910";1;Turquesa;
+"Turquesa/ B6930";1;Turquesa;
+"Turquesa/ B6950";1;Turquesa;
+"turquesa/turquesa claro";1;Turquesa;
+"Turquesa claro/Gris claro/Amarillo claro B6951";1;"Gris, Turquesa, Amarillo";
+"Turquesa vigore";1;Turquesa;
+"Vaquero claro";1;Azul;
+"Verde/ 108";1;Verde;
+Verde/108;1;Verde;
+Verde/333;1;Verde;
+Verde/589;1;Verde;
+"Verde / 8262";1;Verde;
+"Verde/ Negro";1;"Negro, Verde";
+Verde/Rojo;1;"Verde, Rojo";
+"Verde/Verde Caza";1;Verde;
+"Verde/Verde pistacho";1;Verde;
+"Verde Agua+Verde Agua Claro";1;Verde;
+"Verde Bosque";1;Verde;
+"VERDE BOSQUE/BLANCO";1;"Blanco, Verde";
+"Verde Bosque | Natural";1;"Verde, Beige";revisar
+"Verde Bosque | Negro";1;"Negro, Verde";
+"Verde Bosque | Piel Camel / Natural";1;"Verde, Beige, Marrón";revisar
+"Verde Caqui / Natural";1;"Verde, Beige";revisar
+"Verde Caqui / Negro";1;"Negro, Verde";
+"Verde Caqui | Marrón/Burdeos";1;"Verde, Granate, Marrón";
+"Verde Caqui | Negro/Gris";1;"Negro, Gris, Verde";
+"Verde Caza/Camuflaje Marrón";1;"Verde, Marrón, Estampado";
+"Verde Caza/Negro";1;"Negro, Verde";
+"Verde Caza / Negro";1;"Negro, Verde";
+"verde caza/verde kaki";1;Verde;
+"Verde CC1985B 31";1;Verde;
+"Verde esmeralda";1;Verde;
+"VERDE FLUORECENTE";1;"Verde, Flúor";
+"Verde hoja + Amarillo A.V.";1;"Verde, Amarillo, Flúor";
+"Verde hospital";1;Verde;
+"verde jaspeado";1;Verde;
+"Verde Kaki/ 2136";1;Verde;
+"Verde Kaki/ 2252";1;Verde;
+"Verde kaki/ 3019";1;Verde;
+"Verde Kaki/ 3022";1;Verde;
+"Verde kaki/ 6423";1;Verde;
+"Verde kaki/6424";1;Verde;
+"Verde kaki/6426";1;Verde;
+"Verde Kaki/6427";1;Verde;
+"Verde kaki/ Negro";1;"Negro, Verde";
+"Verde lima/ Marrón";1;"Verde, Marrón";
+"Verde Lima/Negro";1;"Negro, Verde";
+"Verde mela";1;Verde;
+"Verde Oliva+Verde Topo";1;Verde;
+"Verde Oliva / Verde Bosque";1;Verde;
+"Verde oscuro+negro+amarillo AV";1;"Negro, Verde, Amarillo, Flúor";
+"Verde Oscuro/ Negro";1;"Negro, Verde";
+"verde topo/verde menta";1;Verde;
+"Violeta- Dance";1;Morado;
+"Violeta/ Dance Plus";1;Morado;
+"Vison/ 6423";1;Marrón;revisar
+Vison/6424;1;Marrón;revisar
+Vison/6426;1;Marrón;revisar
+"Vivo Azul";1;Azul;
+"Vivo Negro";1;Negro;
+"Vivo Verde";1;Verde;
+"Vórtice blanco";1;"Blanco, Estampado";
+"Vórtice negro";1;"Negro, Estampado";
+"White best";1;Blanco;
+"Wine / 600005";1;Granate;
+"Ying yang";1;Estampado;

@@ -2,6 +2,12 @@
   "version": "2.0.0",
   "tasks": [
     {
+      "label": "Azules: arrancar con la BD de producción",
+      "type": "shell",
+      "command": "docker compose down && docker compose up -d && echo 'Importando la BD (unos minutos)...' && docker compose logs -f db",
+      "problemMatcher": []
+    },
+    {
       "label": "Azules: levantar Docker",
       "type": "shell",
       "command": "docker compose up -d --force-recreate && docker compose ps",

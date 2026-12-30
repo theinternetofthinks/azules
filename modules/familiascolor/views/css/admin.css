@@ -1,0 +1,13 @@
+.famcolor-barra { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.famcolor-barra .form-control { max-width: 280px; }
+.famcolor-etiqueta { display: inline-block; margin: 0 4px 4px 0; padding: 2px 8px; border-radius: 3px; background: #e9eef2; color: #25333d; }
+.famcolor-ninguna { color: #a94442; }
+.famcolor-opciones { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.famcolor-opciones label, .famcolor-lista label { font-weight: 400; margin: 0; }
+.famcolor-lista { max-height: 240px; overflow: auto; }
+.famcolor-lista label { display: block; }
+.famcolor-cambiado td { background: #fff8e1 !important; }
+.famcolor-guardar { margin-right: 8px; }
+.famcolor-conteo { display: inline-block; margin: 0 20px 6px 0; }
+.famcolor-csv { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+#famcolor [hidden] { display: none !important; }

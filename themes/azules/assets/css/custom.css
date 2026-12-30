@@ -35,9 +35,13 @@ button {
     border: none;
     padding: 0;
 }
-.btn-primary.active.focus, .btn-primary.active:focus, .btn-primary.active:hover, .btn-primary:active.focus, .btn-primary:active:focus, .btn-primary:active:hover, .open>.btn-primary.dropdown-toggle.focus, .open>.btn-primary.dropdown-toggle:focus, .open>.btn-primary.dropdown-toggle:hover {
+.btn-primary.active.focus, .btn-primary.active:focus, .btn-primary.active:hover, .btn-primary:focus, .btn-primary:active.focus, .btn-primary:active:focus, .btn-primary:active:hover, .open>.btn-primary.dropdown-toggle.focus, .open>.btn-primary.dropdown-toggle:focus, .open>.btn-primary.dropdown-toggle:hover {
       background-color: #77540F;
       outline: 0;
+}
+.page-customer-account .btn-primary {
+  border-radius: 4px!important;
+  padding: 12px 24px!important;
 }
 body#checkout a:hover {
   color:#77540F;
@@ -77,6 +81,11 @@ body#checkout a:hover {
 }
 .btn-default {
   background: #0B1B2B!important;;
+}
+#product-description-short .btn-default {
+    background: none!important;
+    padding: 0;
+    margin: 0!important;
 }
 .elementor-button:hover,
 .btn-primary:hover {
@@ -377,9 +386,17 @@ a:hover {
   background: none;
 }
 .page-addresses .address .address-body {
-      border-radius: 8px;
-    border: 1px solid #77540F;
-    background: #fff;
+  border-left: 1px solid #77540F;
+  min-height: 240px;
+  margin-left: -15px;
+}
+@media (max-width: 768px) {
+  .page-addresses .address .address-body {
+    border-left: 0px solid #77540F;
+    border-bottom: 1px solid #77540F;
+    min-height: initial;
+    margin-left: 0;
+  }
 }
 .page-addresses .address .address-footer {
   border-top: 0;
@@ -904,16 +921,42 @@ a:hover {
   }
 }
 /* ficha de producto */
+.info-metodos .elementor-widget-icon-box .elementor-icon-box-title span,
+.info-metodos .elementor-widget-icon-box .elementor-icon-box-title {
+    font-size: 16px!important;
+    color: rgb(11, 27, 43)!important;
+    margin-bottom: 0px!important;
+}
+.info-metodos .elementor-widget-icon-box .elementor-icon-box-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.info-metodos .elementor-widget-icon-box .elementor-icon-box-icon .elementor-icon{
+    display: flex;
+    width: 48px;
+    height: 48px;
+    position: relative;
+    border-radius: 50%;
+    background: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: center;
+}
+.info-metodos .elementor-widget-icon-box p.elementor-icon-box-description {
+  font-size: 12px!important;
+}
 .elementor-widget-product-stock .elementor-widget-container{
   margin: 0!important;
 }
 .elementor-widget-product-stock  span.ce-product-stock__availability-label:before {
     content: 'Envío de ';
 }
+.ce-product-stock__availability i {
+  display: none!important;
+}
 .elementor-widget-product-stock .ce-product-stock__availability {
   background: rgb(19, 112, 19);
   padding: 12px;
-  border-radius: 4px;
 }
 .elementor-widget-product-stock .ce-product-stock__availability-label,
 .elementor-widget-product-stock .ce-product-stock .ceicon-check {
@@ -1192,6 +1235,11 @@ span.product-miniature-reference {
     display: block;
     margin: auto;
 }
+.stock-products {
+  position: absolute;
+  right: 0;
+  font-size: 12px;
+}
 .stock-products .elementor-widget-container {
   position: relative;
     top: auto;
@@ -1270,6 +1318,7 @@ span.product-miniature-reference {
 #subcategories ul li .subcategory-name:hover, .block-categories .arrows .arrow-down:hover, .block-categories .arrows .arrow-right:hover, .block-categories .collapse-icons .add:hover, .block-categories .collapse-icons .remove:hover, .cart-grid-body a.label:hover {
   color: #77540F;
 }
+
 .card {
   background: none;
 }
@@ -1277,6 +1326,11 @@ span.product-miniature-reference {
 .page-cart .cart-grid-right.col-lg-4 {
   position: sticky;
   top: 150px;
+}
+@media (min-width: 991px) { 
+  .page-cart .cart-grid-body {
+      border-right: 1px solid rgb(0 0 0 / .25);
+  }
 }
 @media (max-width: 991px) { 
   .page-cart .cart-grid-right.col-lg-4 { 
@@ -1567,6 +1621,7 @@ p:empty {
   height: 110vh;
   top: 0;
   left: -50vw;
+  max-width: 400px;
   transition: all .4s linear;
   background: #0B1B2B;
   z-index: 999;
@@ -1728,11 +1783,32 @@ td, th {
 .cart-content-btn .btn,
 .card-block.checkout .btn-primary {
   border-radius: 4px;
+  padding: 18px 24px;
+  font-size: 16px;
 }
-@media screen and (max-width: 991px) {
+
+.promo-input + .btn.btn-primary {
+    padding: 12px 24px;
+    font-size: 12px;
+    border-radius: 0 4px 4px 0;
+}
+
+.products-sort-order .select-list {
+  text-decoration: none;
+}
+.brands-sort .select-list:hover, .products-sort-order .select-list:hover, .suppliers-sort .select-list:hover {
+  background: rgb(119, 84, 15)!important;
+}
+#wishlist-link {
+  display: none!important;
+}
+@media screen and (min-width: 991px) {
     .card-block {
        padding: 12px 12px;
     }
+    .page-cart .separator{
+      display: none!important;
+    } 
 }
 .ce-product-badge {
   background: #77540F;
@@ -2123,4 +2199,92 @@ border: 0!important;
   .page-product .revi-widget-product-8 .revi-product8__list > .revi-review8 {
     flex-basis: 88% !important; /* 1 y asoma la siguiente */
   }
+}
+/* Opiniones Revi: una a una, asomando la siguiente */
+.page-product .revi-widget-product-8 .revi-product8__list {
+  gap: 12px;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.page-product .revi-widget-product-8 .revi-product8__list::-webkit-scrollbar { display: none; }
+
+.page-product .revi-widget-product-8 .revi-product8__list > .revi-review8 {
+  flex: 0 0 85% !important;
+}
+/* Si solo hay una opinión, que ocupe todo el ancho */
+.page-product .revi-widget-product-8 .revi-product8__list > .revi-review8:only-child {
+  flex-basis: 100% !important;
+}
+
+/* Texto limitado a 3 líneas con … */
+.page-product .revi-widget-product-8 .revi-review8__text {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 3 !important;
+  line-clamp: 3;
+  overflow: hidden !important;
+  max-height: none !important;
+}
+
+/* Quita el hueco del pie vacío bajo las tarjetas */
+.page-product .revi-widget-product-8 .revi-product8__listFooter:not(:has(> :not([hidden]))) {
+  display: none !important;
+}
+/* Respuesta de la tienda: máximo 3 líneas */
+.page-product .revi-widget-product-8 .revi-review__replyContent > div {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 3 !important;
+  line-clamp: 3;
+  overflow: hidden !important;
+  max-height: none !important;
+}
+
+/* Opiniones Revi: una a una, todas con la misma altura */
+.page-product .revi-widget-product-8 .revi-product8__list {
+  align-items: stretch !important;
+  gap: 12px;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.page-product .revi-widget-product-8 .revi-product8__list::-webkit-scrollbar { display: none; }
+
+.page-product .revi-widget-product-8 .revi-product8__list > .revi-review8 {
+  flex: 0 0 85% !important;
+  align-self: stretch !important;
+  height: auto !important;
+}
+.page-product .revi-widget-product-8 .revi-product8__list > .revi-review8:only-child {
+  flex-basis: 100% !important;
+}
+
+/* Opinión: máximo 3 líneas */
+.page-product .revi-widget-product-8 .revi-review8__text {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 3 !important;
+  line-clamp: 3;
+  overflow: hidden !important;
+  max-height: none !important;
+}
+
+/* Respuesta de la tienda: máximo 2 líneas */
+.page-product .revi-widget-product-8 .revi-review__replyContent > div {
+  display: -webkit-box !important;
+  -webkit-box-orient: vertical !important;
+  -webkit-line-clamp: 2 !important;
+  line-clamp: 2;
+  overflow: hidden !important;
+  max-height: none !important;
+}
+
+/* Quita el hueco del pie vacío bajo las tarjetas */
+.page-product .revi-widget-product-8 .revi-product8__listFooter:not(:has(> :not([hidden]))) {
+  display: none !important;
+}
+
+/* Evita el parpadeo de carga: VWO (vía GTM) oculta el body */
+html body[id] {
+  opacity: 1 !important;
+  background: #fbfdff !important;
 }

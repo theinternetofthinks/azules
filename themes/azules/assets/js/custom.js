@@ -286,6 +286,86 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Por si el bloque se repinta por otra vía (módulos, Creative Elements…)
   new MutationObserver(moverBoton).observe(document.body, { childList: true, subtree: true });
+
+
+
+  
 });
 
+
+
 })();
+
+(function () {
+  function limpiar() {
+    document.querySelectorAll('.elementor-widget-listing-filters select').forEach(function (sel) {
+      var vistos = {};
+      Array.prototype.slice.call(sel.options).forEach(function (o) {
+        if (!o.dataset.url || /sin filtro/i.test(o.textContent)) return;
+        var nombre = o.textContent.replace(/\s*\(\d+\)\s*$/, '').trim();
+        var previo = vistos[nombre];
+        if (!previo) {
+          vistos[nombre] = o;
+          if (o.textContent !== nombre) o.textContent = nombre;
+          return;
+        }
+        if (o.selected && !previo.selected) {
+          previo.remove();
+          vistos[nombre] = o;
+          o.textContent = nombre;
+        } else {
+          o.remove();
+        }
+      });
+    });
+  }
+  var pendiente;
+  function iniciar() {
+    limpiar();
+    new MutationObserver(function () {
+      clearTimeout(pendiente);
+      pendiente = setTimeout(limpiar, 50);
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
+  else iniciar();
+})();
+
+
+/**
+ * Avisa a GTM (evento consent_estadisticas) cuando se han aceptado las cookies estadísticas.
+ * No ponerlo en el módulo cookiesplus: rompe la vista previa de Creative Elements.
+ */
+(function () {
+  var enviado = false;
+
+  function estadisticasAceptadas() {
+    var m = document.cookie.match(/(?:^|;\s*)cookiesplus=([^;]*)/);
+    if (!m) return false;
+    try {
+      var datos = JSON.parse(decodeURIComponent(m[1]));
+      return !!(datos.consents && datos.consents['cookiesplus-finality-3'] === 'on');
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function avisar() {
+    if (enviado || !estadisticasAceptadas()) return;
+    enviado = true;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'consent_estadisticas' });
+  }
+
+  avisar();
+
+  // Al aceptar en el banner o en el panel, sin recargar la página
+  document.addEventListener('click', function (e) {
+    if (e.target.closest && e.target.closest('#cookiesplus-modal')) {
+      [500, 1500, 3000].forEach(function (ms) { setTimeout(avisar, ms); });
+    }
+  }, true);
+})();
+
+// Guía de tallas
+import('/themes/azules/assets/js/guia-tallas.js?v=4').catch(console.error);

@@ -78,9 +78,9 @@
       </a>
     {/block}
     <ul>
-      <li><a href="">Aviso Legal</a></li>
-      <li><a href="">Privacidad</a></li>
-      <li><a href="">Cookies</a></li>
+      <li><a href="{url entity='cms' id=2}">Aviso Legal</a></li>
+      <li><a href="{url entity='cms' id=6}">Privacidad</a></li>
+      <li><a href="{url entity='cms' id=7}" rel="nofollow" onclick="return typeof cookieGdpr === 'undefined' || (cookieGdpr.displayModalAdvanced(false), false);">Configurar cookies</a></li>
     </ul>
   </div>
 
